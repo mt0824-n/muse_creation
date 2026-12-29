@@ -76,6 +76,9 @@ mkdir -p "$FONTS_DST"
 [ -f "$FONTS_DST/BebasNeue-Bold.otf" ] || cp /usr/share/fonts/opentype/bebas-neue/BebasNeue-Bold.otf "$FONTS_DST/"
 
 echo "[6/7] SFX already in repo (assets/sfx) — skipping fetch."
-echo "[7/7] Done."
+echo "[7/7] Optional Remotion layer (yt_v1/)..."
+if command -v npm >/dev/null && [ -f "$REPO_DIR/yt_v1/remotion_template/package-lock.json" ]; then
+  (cd "$REPO_DIR/yt_v1/remotion_template" && npm ci --no-audit --no-fund) || echo "npm ci failed (optional layer)"
+fi
 
 echo "muse_creation environment ready! Test: ~/.venv/bin/python pipeline/build_series.py 1"

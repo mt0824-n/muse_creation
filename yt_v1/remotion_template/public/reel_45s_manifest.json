@@ -1,0 +1,651 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "total_s": 45.0,
+  "total_frames": 1350,
+  "score_start_s": 22.52,
+  "beats": {
+    "l1_hook": {
+      "start_s": 0.12,
+      "end_s": 3.176
+    },
+    "l2_mcnibble": {
+      "start_s": 3.416,
+      "end_s": 6.561
+    },
+    "l3_max_20": {
+      "start_s": 6.801,
+      "end_s": 10.189
+    },
+    "l4_viking": {
+      "start_s": 10.429,
+      "end_s": 13.184
+    },
+    "l5_ai": {
+      "start_s": 13.424,
+      "end_s": 16.862
+    },
+    "l6_gucci_huss": {
+      "start_s": 17.102,
+      "end_s": 22.13
+    },
+    "b1_and_with_that": {
+      "start_s": 23.07,
+      "end_s": 24.748
+    },
+    "b2_season_ends": {
+      "start_s": 24.608,
+      "end_s": 29.27
+    },
+    "b3_goodnight": {
+      "start_s": 29.79,
+      "end_s": 31.326
+    },
+    "l7_mystery": {
+      "start_s": 34.4,
+      "end_s": 39.096
+    },
+    "l8_cta": {
+      "start_s": 39.376,
+      "end_s": 41.587
+    }
+  },
+  "words": [
+    {
+      "beat": "l1_hook",
+      "role": "host_hook",
+      "word": "2026",
+      "start_s": 1.06,
+      "end_s": 1.64
+    },
+    {
+      "beat": "l1_hook",
+      "role": "host_hook",
+      "word": "wasn't",
+      "start_s": 1.64,
+      "end_s": 2.22
+    },
+    {
+      "beat": "l1_hook",
+      "role": "host_hook",
+      "word": "even",
+      "start_s": 2.22,
+      "end_s": 2.4
+    },
+    {
+      "beat": "l1_hook",
+      "role": "host_hook",
+      "word": "a",
+      "start_s": 2.4,
+      "end_s": 2.62
+    },
+    {
+      "beat": "l1_hook",
+      "role": "host_hook",
+      "word": "real",
+      "start_s": 2.62,
+      "end_s": 2.78
+    },
+    {
+      "beat": "l1_hook",
+      "role": "host_hook",
+      "word": "year.",
+      "start_s": 2.78,
+      "end_s": 3.14
+    },
+    {
+      "beat": "l2_mcnibble",
+      "role": "host_hook",
+      "word": "A",
+      "start_s": 3.416,
+      "end_s": 3.656
+    },
+    {
+      "beat": "l2_mcnibble",
+      "role": "host_hook",
+      "word": "billionaire",
+      "start_s": 3.656,
+      "end_s": 3.976
+    },
+    {
+      "beat": "l2_mcnibble",
+      "role": "host_hook",
+      "word": "CEO",
+      "start_s": 3.976,
+      "end_s": 4.616
+    },
+    {
+      "beat": "l2_mcnibble",
+      "role": "host_hook",
+      "word": "looked",
+      "start_s": 4.616,
+      "end_s": 5.136
+    },
+    {
+      "beat": "l2_mcnibble",
+      "role": "host_hook",
+      "word": "terrified",
+      "start_s": 5.136,
+      "end_s": 5.536
+    },
+    {
+      "beat": "l2_mcnibble",
+      "role": "host_hook",
+      "word": "of",
+      "start_s": 5.536,
+      "end_s": 5.796
+    },
+    {
+      "beat": "l2_mcnibble",
+      "role": "host_hook",
+      "word": "his",
+      "start_s": 5.796,
+      "end_s": 6.016
+    },
+    {
+      "beat": "l2_mcnibble",
+      "role": "host_hook",
+      "word": "own",
+      "start_s": 6.016,
+      "end_s": 6.216
+    },
+    {
+      "beat": "l2_mcnibble",
+      "role": "host_hook",
+      "word": "burger.",
+      "start_s": 6.216,
+      "end_s": 6.476
+    },
+    {
+      "beat": "l3_max_20",
+      "role": "host_hook",
+      "word": "Maxxing",
+      "start_s": 6.801,
+      "end_s": 7.361
+    },
+    {
+      "beat": "l3_max_20",
+      "role": "host_hook",
+      "word": "hit",
+      "start_s": 7.361,
+      "end_s": 7.541
+    },
+    {
+      "beat": "l3_max_20",
+      "role": "host_hook",
+      "word": "the",
+      "start_s": 7.541,
+      "end_s": 7.681
+    },
+    {
+      "beat": "l3_max_20",
+      "role": "host_hook",
+      "word": "dictionary,",
+      "start_s": 7.681,
+      "end_s": 8.121
+    },
+    {
+      "beat": "l3_max_20",
+      "role": "host_hook",
+      "word": "and",
+      "start_s": 8.581,
+      "end_s": 8.741
+    },
+    {
+      "beat": "l3_max_20",
+      "role": "host_hook",
+      "word": "a",
+      "start_s": 8.741,
+      "end_s": 8.861
+    },
+    {
+      "beat": "l3_max_20",
+      "role": "host_hook",
+      "word": "director",
+      "start_s": 8.861,
+      "end_s": 9.161
+    },
+    {
+      "beat": "l3_max_20",
+      "role": "host_hook",
+      "word": "was",
+      "start_s": 9.161,
+      "end_s": 9.521
+    },
+    {
+      "beat": "l3_max_20",
+      "role": "host_hook",
+      "word": "only",
+      "start_s": 9.521,
+      "end_s": 9.761
+    },
+    {
+      "beat": "l3_max_20",
+      "role": "host_hook",
+      "word": "twenty.",
+      "start_s": 9.761,
+      "end_s": 10.161
+    },
+    {
+      "beat": "l4_viking",
+      "role": "host_hook",
+      "word": "Fans",
+      "start_s": 10.429,
+      "end_s": 10.849
+    },
+    {
+      "beat": "l4_viking",
+      "role": "host_hook",
+      "word": "rowed",
+      "start_s": 10.849,
+      "end_s": 11.049
+    },
+    {
+      "beat": "l4_viking",
+      "role": "host_hook",
+      "word": "a",
+      "start_s": 11.049,
+      "end_s": 11.469
+    },
+    {
+      "beat": "l4_viking",
+      "role": "host_hook",
+      "word": "Viking",
+      "start_s": 11.469,
+      "end_s": 11.509
+    },
+    {
+      "beat": "l4_viking",
+      "role": "host_hook",
+      "word": "ship",
+      "start_s": 11.469,
+      "end_s": 11.889
+    },
+    {
+      "beat": "l4_viking",
+      "role": "host_hook",
+      "word": "right",
+      "start_s": 11.889,
+      "end_s": 12.309
+    },
+    {
+      "beat": "l4_viking",
+      "role": "host_hook",
+      "word": "through",
+      "start_s": 12.309,
+      "end_s": 12.569
+    },
+    {
+      "beat": "l4_viking",
+      "role": "host_hook",
+      "word": "Times",
+      "start_s": 12.569,
+      "end_s": 12.889
+    },
+    {
+      "beat": "l4_viking",
+      "role": "host_hook",
+      "word": "Square.",
+      "start_s": 12.889,
+      "end_s": 13.149
+    },
+    {
+      "beat": "l5_ai",
+      "role": "host_hook",
+      "word": "Google's",
+      "start_s": 13.424,
+      "end_s": 14.024
+    },
+    {
+      "beat": "l5_ai",
+      "role": "host_hook",
+      "word": "AI",
+      "start_s": 14.024,
+      "end_s": 14.444
+    },
+    {
+      "beat": "l5_ai",
+      "role": "host_hook",
+      "word": "congratulated",
+      "start_s": 14.444,
+      "end_s": 15.244
+    },
+    {
+      "beat": "l5_ai",
+      "role": "host_hook",
+      "word": "a",
+      "start_s": 15.244,
+      "end_s": 15.744
+    },
+    {
+      "beat": "l5_ai",
+      "role": "host_hook",
+      "word": "literal",
+      "start_s": 15.744,
+      "end_s": 16.024
+    },
+    {
+      "beat": "l5_ai",
+      "role": "host_hook",
+      "word": "newborn",
+      "start_s": 16.024,
+      "end_s": 16.484
+    },
+    {
+      "beat": "l5_ai",
+      "role": "host_hook",
+      "word": "baby.",
+      "start_s": 16.484,
+      "end_s": 16.824
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "Gucci",
+      "start_s": 17.102,
+      "end_s": 17.602
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "Morty",
+      "start_s": 17.602,
+      "end_s": 17.962
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "stole",
+      "start_s": 17.962,
+      "end_s": 18.302
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "aura,",
+      "start_s": 18.302,
+      "end_s": 18.662
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "and",
+      "start_s": 19.102,
+      "end_s": 19.182
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "a",
+      "start_s": 19.182,
+      "end_s": 19.302
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "Roblox",
+      "start_s": 19.302,
+      "end_s": 19.782
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "kid",
+      "start_s": 19.782,
+      "end_s": 20.002
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "hit",
+      "start_s": 20.002,
+      "end_s": 20.462
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "106",
+      "start_s": 20.462,
+      "end_s": 21.122
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "million",
+      "start_s": 21.122,
+      "end_s": 21.642
+    },
+    {
+      "beat": "l6_gucci_huss",
+      "role": "host_hook",
+      "word": "plays.",
+      "start_s": 21.642,
+      "end_s": 22.042
+    },
+    {
+      "beat": "b1_and_with_that",
+      "role": "finale_voice",
+      "word": "And",
+      "start_s": 23.07,
+      "end_s": 23.49
+    },
+    {
+      "beat": "b1_and_with_that",
+      "role": "finale_voice",
+      "word": "with",
+      "start_s": 23.49,
+      "end_s": 23.81
+    },
+    {
+      "beat": "b1_and_with_that",
+      "role": "finale_voice",
+      "word": "that,",
+      "start_s": 23.81,
+      "end_s": 24.57
+    },
+    {
+      "beat": "b2_season_ends",
+      "role": "finale_voice",
+      "word": "the",
+      "start_s": 24.608,
+      "end_s": 24.948
+    },
+    {
+      "beat": "b2_season_ends",
+      "role": "finale_voice",
+      "word": "2026",
+      "start_s": 24.948,
+      "end_s": 26.748
+    },
+    {
+      "beat": "b2_season_ends",
+      "role": "finale_voice",
+      "word": "season",
+      "start_s": 26.748,
+      "end_s": 27.428
+    },
+    {
+      "beat": "b2_season_ends",
+      "role": "finale_voice",
+      "word": "comes",
+      "start_s": 27.428,
+      "end_s": 27.988
+    },
+    {
+      "beat": "b2_season_ends",
+      "role": "finale_voice",
+      "word": "to",
+      "start_s": 27.988,
+      "end_s": 28.208
+    },
+    {
+      "beat": "b2_season_ends",
+      "role": "finale_voice",
+      "word": "an",
+      "start_s": 28.208,
+      "end_s": 28.408
+    },
+    {
+      "beat": "b2_season_ends",
+      "role": "finale_voice",
+      "word": "end.",
+      "start_s": 28.408,
+      "end_s": 28.828
+    },
+    {
+      "beat": "b3_goodnight",
+      "role": "finale_voice",
+      "word": "Goodnight.",
+      "start_s": 29.79,
+      "end_s": 30.63
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "And",
+      "start_s": 34.4,
+      "end_s": 34.62
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "number",
+      "start_s": 34.62,
+      "end_s": 34.82
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "one?",
+      "start_s": 34.82,
+      "end_s": 35.36
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "Not",
+      "start_s": 35.66,
+      "end_s": 35.78
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "a",
+      "start_s": 35.78,
+      "end_s": 36.0
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "joke,",
+      "start_s": 36.0,
+      "end_s": 36.22
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "not",
+      "start_s": 36.58,
+      "end_s": 36.62
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "AI\u2014and",
+      "start_s": 36.6,
+      "end_s": 37.58
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "the",
+      "start_s": 37.58,
+      "end_s": 37.7
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "ending",
+      "start_s": 37.7,
+      "end_s": 37.94
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "made",
+      "start_s": 37.94,
+      "end_s": 38.22
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "everyone",
+      "start_s": 38.22,
+      "end_s": 38.62
+    },
+    {
+      "beat": "l7_mystery",
+      "role": "host_warm",
+      "word": "cry.",
+      "start_s": 38.62,
+      "end_s": 39.0
+    },
+    {
+      "beat": "l8_cta",
+      "role": "host_hook",
+      "word": "Watch",
+      "start_s": 39.376,
+      "end_s": 39.776
+    },
+    {
+      "beat": "l8_cta",
+      "role": "host_hook",
+      "word": "the",
+      "start_s": 39.776,
+      "end_s": 39.976
+    },
+    {
+      "beat": "l8_cta",
+      "role": "host_hook",
+      "word": "full",
+      "start_s": 39.976,
+      "end_s": 40.156
+    },
+    {
+      "beat": "l8_cta",
+      "role": "host_hook",
+      "word": "Top",
+      "start_s": 40.156,
+      "end_s": 40.456
+    },
+    {
+      "beat": "l8_cta",
+      "role": "host_hook",
+      "word": "10",
+      "start_s": 40.456,
+      "end_s": 40.736
+    },
+    {
+      "beat": "l8_cta",
+      "role": "host_hook",
+      "word": "on",
+      "start_s": 40.736,
+      "end_s": 40.996
+    },
+    {
+      "beat": "l8_cta",
+      "role": "host_hook",
+      "word": "Peak",
+      "start_s": 40.996,
+      "end_s": 41.216
+    },
+    {
+      "beat": "l8_cta",
+      "role": "host_hook",
+      "word": "Land.",
+      "start_s": 41.216,
+      "end_s": 41.476
+    }
+  ]
+}

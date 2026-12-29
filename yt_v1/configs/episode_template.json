@@ -1,0 +1,51 @@
+{
+  "slug": "top10_topic_year",
+  "channel_handle": "@peak land",
+  "formats": {
+    "long_16x9": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "target_intro_s": 16,
+      "target_total_min": "8-11"
+    },
+    "reel_9x16": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "target_duration_s": 45,
+      "max_duration_s": 58,
+      "hide_rank_1_spoiler": true
+    }
+  },
+  "voices": {
+    "engine": "kokoro",
+    "host_hook": "am_michael (speed=1.08-1.14)",
+    "host_story": "am_michael (speed=1.02)",
+    "host_deadpan": "am_michael (speed=0.95)",
+    "official_dry": "bm_george",
+    "ai_or_alt_voice": "af_bella",
+    "season_finale_deep": "bm_lewis (90.6 Hz, speed=0.78-0.86, warmth EQ + hall reverb)"
+  },
+  "drive_folder_name": "TOP10",
+  "segments": [
+    {
+      "id": "00_cold_open",
+      "goal": "Fast 14-18s word-synced hook flashing 3-4 moments and teasing #1 with zero filler."
+    },
+    {
+      "id": "01_to_10_ranked_entries",
+      "note": "Mute all user-uploaded Fair Use reference clips; apply cropdetect to remove black sidebars; credit outlet logos cleanly on screen."
+    },
+    {
+      "id": "12_outro",
+      "goal": "Wish/CTA card (or end-screen slots when channel has playlist) + optional deep-voice season-finale callback montage."
+    }
+  ],
+  "assets_policy": {
+    "bg_removal_model": "u2netp",
+    "depth_model": "Depth-Anything-V2-Small INT8 ONNX (Apache-2.0)",
+    "depth_defaults": { "sigma": 18.0, "strength": 0.013, "overscan": 1.05 },
+    "audio_loudness_target": { "I_lufs": -14.0, "TP_dbfs": -1.5, "LRA_lu": 11.0 }
+  }
+}

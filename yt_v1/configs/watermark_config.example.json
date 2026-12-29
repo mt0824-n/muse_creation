@@ -1,0 +1,14 @@
+{
+  "handle": "@peak land",
+  "accent_hex": "#FFD93D",
+  "landscape": {
+    "size": [1920, 1080],
+    "pill_anchor": "top-right",
+    "stamp_anchor": "bottom-right"
+  },
+  "vertical": {
+    "size": [1080, 1920],
+    "pill_anchor": "top-left-safe (x=66, y=186)",
+    "stamp_anchor": "bottom-left-safe (x=72, y=1326)"
+  }
+}

@@ -1,0 +1,927 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "total_s": 45.188,
+  "total_frames": 1356,
+  "product_slam_s": 19.784,
+  "google_type_start_s": 21.618,
+  "google_type_step_s": 0.095,
+  "google_search_click_s": 23.673,
+  "google_ai_card_s": 25.61,
+  "scenes": {
+    "hook": {
+      "start_s": 0.0,
+      "end_s": 10.707
+    },
+    "mcnibble": {
+      "start_s": 10.707,
+      "end_s": 20.918
+    },
+    "google": {
+      "start_s": 20.918,
+      "end_s": 30.02
+    },
+    "huss": {
+      "start_s": 30.02,
+      "end_s": 36.084
+    },
+    "punch": {
+      "start_s": 36.084,
+      "end_s": 45.188375
+    }
+  },
+  "lines": [
+    {
+      "id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "text": "2026 broke the internet. A billionaire panicked over a burger, Google thought a newborn could type, and one tiny monkey made everyone cry.",
+      "lead_s": 0.25,
+      "gap_after_s": 0.45,
+      "start_s": 0.0,
+      "speech_start_s": 0.25,
+      "speech_end_s": 10.257,
+      "end_s": 10.707,
+      "duration_s": 10.707
+    },
+    {
+      "id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "text": "Exhibit A: corporate executives trying to look relatable online. Instead of eating it like a normal human...",
+      "lead_s": 0.15,
+      "gap_after_s": 0.32,
+      "start_s": 10.707,
+      "speech_start_s": 10.857,
+      "speech_end_s": 18.164,
+      "end_s": 18.484,
+      "duration_s": 7.776
+    },
+    {
+      "id": "02_mcnibble_punch",
+      "scene": "mcnibble_punch",
+      "role": "host_deadpan",
+      "text": "He called it a... product.",
+      "lead_s": 0.1,
+      "gap_after_s": 0.55,
+      "start_s": 18.484,
+      "speech_start_s": 18.584,
+      "speech_end_s": 20.368,
+      "end_s": 20.918,
+      "duration_s": 2.435
+    },
+    {
+      "id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "text": "Then the internet convinced Google's AI it was talking to a newborn.",
+      "lead_s": 0.15,
+      "gap_after_s": 0.35,
+      "start_s": 20.918,
+      "speech_start_s": 21.068,
+      "speech_end_s": 25.28,
+      "end_s": 25.63,
+      "duration_s": 4.712
+    },
+    {
+      "id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "text": "Welcome to the world! It is amazing you can already type so well!",
+      "lead_s": 0.12,
+      "gap_after_s": 0.5,
+      "start_s": 25.63,
+      "speech_start_s": 25.75,
+      "speech_end_s": 29.52,
+      "end_s": 30.02,
+      "duration_s": 4.39
+    },
+    {
+      "id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "text": "By December, one Roblox basketball sound crossed 106 million plays.",
+      "lead_s": 0.18,
+      "gap_after_s": 0.55,
+      "start_s": 30.02,
+      "speech_start_s": 30.2,
+      "speech_end_s": 35.534,
+      "end_s": 36.084,
+      "duration_s": 6.064
+    },
+    {
+      "id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "text": "Yet the biggest meme of 2026 wasn't brainrot. It was a tiny monkey who just needed a hug.",
+      "lead_s": 0.45,
+      "gap_after_s": 1.2,
+      "start_s": 36.084,
+      "speech_start_s": 36.534,
+      "speech_end_s": 43.988,
+      "end_s": 45.188,
+      "duration_s": 9.105
+    }
+  ],
+  "words": [
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "2026",
+      "start_s": 0.25,
+      "end_s": 1.51
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "broke",
+      "start_s": 1.51,
+      "end_s": 1.91
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "the",
+      "start_s": 1.91,
+      "end_s": 2.21
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "internet.",
+      "start_s": 2.21,
+      "end_s": 2.63
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "A",
+      "start_s": 3.27,
+      "end_s": 3.29
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "billionaire",
+      "start_s": 3.29,
+      "end_s": 3.67
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "panicked",
+      "start_s": 3.67,
+      "end_s": 4.21
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "over",
+      "start_s": 4.21,
+      "end_s": 4.51
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "a",
+      "start_s": 4.51,
+      "end_s": 4.69
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "burger,",
+      "start_s": 4.69,
+      "end_s": 5.01
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "Google",
+      "start_s": 5.59,
+      "end_s": 5.67
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "thought",
+      "start_s": 5.67,
+      "end_s": 6.07
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "a",
+      "start_s": 6.07,
+      "end_s": 6.29
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "newborn",
+      "start_s": 6.29,
+      "end_s": 6.63
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "could",
+      "start_s": 6.63,
+      "end_s": 7.05
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "type,",
+      "start_s": 7.05,
+      "end_s": 7.39
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "and",
+      "start_s": 7.81,
+      "end_s": 7.99
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "one",
+      "start_s": 7.99,
+      "end_s": 8.37
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "tiny",
+      "start_s": 8.37,
+      "end_s": 8.75
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "monkey",
+      "start_s": 8.75,
+      "end_s": 9.05
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "made",
+      "start_s": 9.05,
+      "end_s": 9.41
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "everyone",
+      "start_s": 9.41,
+      "end_s": 9.87
+    },
+    {
+      "line_id": "00_hook",
+      "scene": "hook",
+      "role": "host_hook",
+      "word": "cry.",
+      "start_s": 9.87,
+      "end_s": 10.23
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "Exhibit",
+      "start_s": 10.857,
+      "end_s": 11.317
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "A:",
+      "start_s": 11.317,
+      "end_s": 12.037
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "corporate",
+      "start_s": 12.037,
+      "end_s": 12.417
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "executives",
+      "start_s": 12.417,
+      "end_s": 13.097
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "trying",
+      "start_s": 13.097,
+      "end_s": 13.477
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "to",
+      "start_s": 13.477,
+      "end_s": 13.617
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "look",
+      "start_s": 13.617,
+      "end_s": 13.917
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "relatable",
+      "start_s": 13.917,
+      "end_s": 14.437
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "online.",
+      "start_s": 14.437,
+      "end_s": 15.297
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "Instead",
+      "start_s": 15.837,
+      "end_s": 15.977
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "of",
+      "start_s": 15.977,
+      "end_s": 16.217
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "eating",
+      "start_s": 16.217,
+      "end_s": 16.477
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "it",
+      "start_s": 16.477,
+      "end_s": 16.957
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "like",
+      "start_s": 16.957,
+      "end_s": 17.197
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "a",
+      "start_s": 17.197,
+      "end_s": 17.417
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "normal",
+      "start_s": 17.417,
+      "end_s": 17.717
+    },
+    {
+      "line_id": "01_mcnibble_setup",
+      "scene": "mcnibble",
+      "role": "official_dry",
+      "word": "human...",
+      "start_s": 17.717,
+      "end_s": 18.077
+    },
+    {
+      "line_id": "02_mcnibble_punch",
+      "scene": "mcnibble_punch",
+      "role": "host_deadpan",
+      "word": "He",
+      "start_s": 18.584,
+      "end_s": 18.844
+    },
+    {
+      "line_id": "02_mcnibble_punch",
+      "scene": "mcnibble_punch",
+      "role": "host_deadpan",
+      "word": "called",
+      "start_s": 18.844,
+      "end_s": 19.084
+    },
+    {
+      "line_id": "02_mcnibble_punch",
+      "scene": "mcnibble_punch",
+      "role": "host_deadpan",
+      "word": "it",
+      "start_s": 19.084,
+      "end_s": 19.364
+    },
+    {
+      "line_id": "02_mcnibble_punch",
+      "scene": "mcnibble_punch",
+      "role": "host_deadpan",
+      "word": "a",
+      "start_s": 19.364,
+      "end_s": 19.784
+    },
+    {
+      "line_id": "02_mcnibble_punch",
+      "scene": "mcnibble_punch",
+      "role": "host_deadpan",
+      "word": "product.",
+      "start_s": 19.784,
+      "end_s": 20.044
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "Then",
+      "start_s": 21.068,
+      "end_s": 21.268
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "the",
+      "start_s": 21.268,
+      "end_s": 21.608
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "internet",
+      "start_s": 21.608,
+      "end_s": 21.848
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "convinced",
+      "start_s": 21.848,
+      "end_s": 22.388
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "Google's",
+      "start_s": 22.388,
+      "end_s": 23.088
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "AI",
+      "start_s": 23.088,
+      "end_s": 23.528
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "it",
+      "start_s": 23.968,
+      "end_s": 23.968
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "was",
+      "start_s": 23.968,
+      "end_s": 24.188
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "talking",
+      "start_s": 24.188,
+      "end_s": 24.448
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "to",
+      "start_s": 24.448,
+      "end_s": 24.728
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "a",
+      "start_s": 24.728,
+      "end_s": 24.828
+    },
+    {
+      "line_id": "03_google_setup",
+      "scene": "google",
+      "role": "host_story",
+      "word": "newborn.",
+      "start_s": 24.828,
+      "end_s": 25.168
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "Welcome",
+      "start_s": 25.75,
+      "end_s": 26.15
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "to",
+      "start_s": 26.15,
+      "end_s": 26.43
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "the",
+      "start_s": 26.43,
+      "end_s": 26.55
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "world!",
+      "start_s": 26.55,
+      "end_s": 26.99
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "It",
+      "start_s": 27.35,
+      "end_s": 27.45
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "is",
+      "start_s": 27.45,
+      "end_s": 27.67
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "amazing",
+      "start_s": 27.67,
+      "end_s": 27.99
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "you",
+      "start_s": 27.99,
+      "end_s": 28.29
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "can",
+      "start_s": 28.29,
+      "end_s": 28.51
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "already",
+      "start_s": 28.51,
+      "end_s": 28.73
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "type",
+      "start_s": 28.73,
+      "end_s": 29.03
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "so",
+      "start_s": 29.03,
+      "end_s": 29.29
+    },
+    {
+      "line_id": "04_google_ai",
+      "scene": "google_ai",
+      "role": "ai_voice",
+      "word": "well!",
+      "start_s": 29.29,
+      "end_s": 29.49
+    },
+    {
+      "line_id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "word": "By",
+      "start_s": 30.2,
+      "end_s": 30.44
+    },
+    {
+      "line_id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "word": "December,",
+      "start_s": 30.44,
+      "end_s": 30.88
+    },
+    {
+      "line_id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "word": "one",
+      "start_s": 31.36,
+      "end_s": 31.56
+    },
+    {
+      "line_id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "word": "Roblox",
+      "start_s": 31.56,
+      "end_s": 32.18
+    },
+    {
+      "line_id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "word": "basketball",
+      "start_s": 32.18,
+      "end_s": 32.66
+    },
+    {
+      "line_id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "word": "sound",
+      "start_s": 32.66,
+      "end_s": 33.22
+    },
+    {
+      "line_id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "word": "crossed",
+      "start_s": 33.22,
+      "end_s": 33.76
+    },
+    {
+      "line_id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "word": "106",
+      "start_s": 33.76,
+      "end_s": 34.52
+    },
+    {
+      "line_id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "word": "million",
+      "start_s": 34.52,
+      "end_s": 35.04
+    },
+    {
+      "line_id": "05_huss_stat",
+      "scene": "huss",
+      "role": "host_hook",
+      "word": "plays.",
+      "start_s": 35.04,
+      "end_s": 35.5
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "Yet",
+      "start_s": 36.534,
+      "end_s": 36.794
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "the",
+      "start_s": 36.794,
+      "end_s": 37.054
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "biggest",
+      "start_s": 37.054,
+      "end_s": 37.414
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "meme",
+      "start_s": 37.414,
+      "end_s": 37.754
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "of",
+      "start_s": 37.754,
+      "end_s": 38.214
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "2026",
+      "start_s": 38.214,
+      "end_s": 39.514
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "wasn't",
+      "start_s": 39.514,
+      "end_s": 39.994
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "brainrot.",
+      "start_s": 39.994,
+      "end_s": 40.694
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "It",
+      "start_s": 41.214,
+      "end_s": 41.314
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "was",
+      "start_s": 41.314,
+      "end_s": 41.534
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "a",
+      "start_s": 41.534,
+      "end_s": 41.814
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "tiny",
+      "start_s": 41.814,
+      "end_s": 42.074
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "monkey",
+      "start_s": 42.074,
+      "end_s": 42.534
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "who",
+      "start_s": 42.534,
+      "end_s": 42.894
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "just",
+      "start_s": 42.894,
+      "end_s": 43.174
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "needed",
+      "start_s": 43.174,
+      "end_s": 43.454
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "a",
+      "start_s": 43.454,
+      "end_s": 43.734
+    },
+    {
+      "line_id": "06_punch_tribute",
+      "scene": "punch",
+      "role": "host_warm",
+      "word": "hug.",
+      "start_s": 43.734,
+      "end_s": 43.954
+    }
+  ],
+  "mute_windows": [
+    {
+      "start_s": 18.351,
+      "end_s": 18.484
+    },
+    {
+      "start_s": 19.424,
+      "end_s": 19.804
+    },
+    {
+      "start_s": 35.884,
+      "end_s": 36.134
+    }
+  ]
+}

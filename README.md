@@ -26,3 +26,8 @@ Outputs land in `pipeline/output/<slug>/`.
 - BGM mix: BGM 100%, voice -15%. Trivia = playful, motivation = epic, calm = soft.
 - Post US audience: 8:00 am HKT = 7 pm ET previous evening.
 - Paste BGM + image credits into every description. Differentiate each reel; avoid template clones.
+
+## yt_v1/ — original YT_V1- factory (merged 2026-12-29)
+Remotion template (long-form + reel compositions), pipeline modules
+(audio, captions, depth parallax, watermark, QA), configs, examples,
+agent skill and house rules. Node 24 + `npm ci` in yt_v1/remotion_template.
