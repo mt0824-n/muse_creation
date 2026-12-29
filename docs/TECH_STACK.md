@@ -36,3 +36,13 @@ loudnorm -14 LUFS, QA contact sheet (6 frames).
 ## Optional layer (in mt0824-n/YT_V1- repo)
 Remotion 4 + React for long-form/sticker-card variants, rembg u2netp
 background removal, Depth-Anything-V2-Small parallax. Not required for Shorts.
+
+## Full system layer (from YT_V1- setup, now in setup/env-setup.sh)
+- apt: ffmpeg, espeak-ng (Kokoro phonemizer), fonts-montserrat,
+  fonts-bebas-neue, curl, jq
+- venv $HOME/.venv: edge-tts, faster-whisper, rembg[cpu], kokoro-onnx,
+  soundfile, pillow, numpy, scipy, requests, pydantic,
+  google-api-python-client, google-auth-oauthlib (YouTube upload API)
+- Commercial-safe CPU models: u2netp (MIT, NEVER bria-rmbg CC BY-NC),
+  Depth-Anything-V2-Small INT8 (Apache-2.0, NEVER Base/Large CC BY-NC),
+  Kokoro-82M INT8 (Apache-2.0)
