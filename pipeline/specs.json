@@ -1,0 +1,578 @@
+[
+ {
+  "beats": [
+   {
+    "headline": "THIS WILL BE\nON THE TEST",
+    "img": "02_blank_wojak.jpg",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "vo": "There are five types of students when the teacher says, this will be on the test."
+   },
+   {
+    "headline": "#1 THE SCHOLAR",
+    "img": "17_kitty_at_shakespeare_books.jpg",
+    "motion": "zoom",
+    "sfx": "marker_line.wav",
+    "vo": "Number one, the scholar. Already highlighted it. In three colors. Before the teacher finished the sentence."
+   },
+   {
+    "headline": "#2 PANIC WRITER",
+    "img": "10_surprised_cat_at_night.jpg",
+    "motion": "shake",
+    "sfx": "typekey_hard.wav",
+    "vo": "Number two, the panic writer. Writes down everything, including the teacher coughing."
+   },
+   {
+    "headline": "#3 THE NPC",
+    "img": "58_popular_npc_face_close_up.jpg",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Number three, the NPC. Nods like he understands. He does not. He will never."
+   },
+   {
+    "headline": "#4 THE SLEEPER",
+    "img": "50_77_105_sleepy_pete_152926109.jpg",
+    "motion": "pan",
+    "sfx": "bubble_pop.wav",
+    "vo": "Number four, the sleeper. Wakes up, hears test, goes back to sleep. Fearless."
+   },
+   {
+    "headline": "WHICH ONE\nARE YOU?",
+    "img": "01_holding_laugh.jpg",
+    "motion": "snap",
+    "pad": 0.3,
+    "sfx": "sparkle.wav",
+    "vo": "And number five, the one who asks, will this be on the test, right after the teacher said it. Which one are you? Comment your number."
+   }
+  ],
+  "slug": "01_class_types",
+  "style": {
+   "cap_y": 1580,
+   "head_color": "#FFD93D",
+   "head_y": 190,
+   "pitch": 1.1,
+   "tempo": 1.12
+  },
+  "title": "Types of Students When the Teacher Says This Will Be on the Test"
+ },
+ {
+  "beats": [
+   {
+    "headline": "GROUP PROJECT\nPOV",
+    "img": "09_crying_homework.jpg",
+    "motion": "zoom",
+    "sfx": "bass_hit_short.wav",
+    "vo": "POV, your teacher puts you in a group project with three people you have never seen attend class."
+   },
+   {
+    "headline": "DAY 1:\nWE GOT THIS",
+    "img": "04_scheming_rat.jpg",
+    "motion": "pan",
+    "sfx": "ui_click.wav",
+    "vo": "Day one, everyone is motivated. We got this, team. Somebody makes a group chat. Nobody replies."
+   },
+   {
+    "headline": "DAY 3",
+    "img": "51_a_cat_sleeping_on_a_chair.jpg",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "Day three, one person is asleep, one person left the chat, and one person just sends a thumbs up emoji."
+   },
+   {
+    "headline": "LET HIM COOK\n(ALONE)",
+    "img": "07_chef_cat.jpg",
+    "motion": "snap",
+    "sfx": "sparkle.wav",
+    "vo": "So guess who does the entire project at 2 AM? Let him cook, apparently. Alone."
+   },
+   {
+    "headline": "WE DID GREAT??",
+    "img": "03_shocked_cat.jpg",
+    "motion": "shake",
+    "pad": 0.35,
+    "sfx": "impact_cine.wav",
+    "vo": "Presentation day, my teammate reads my slides and says, wow, we did great. WE?"
+   },
+   {
+    "headline": "TAG THE GHOST",
+    "img": "02_skeptical_stare.jpg",
+    "motion": "zoom",
+    "pad": 0.3,
+    "sfx": "swipe_short.wav",
+    "vo": "Same grade. Same A. I carried four people and got paid in exposure. Tag your group project ghost."
+   }
+  ],
+  "slug": "02_group_project",
+  "style": {
+   "cap_y": 1540,
+   "fg_y": 470,
+   "head_color": "#40E0FF",
+   "head_y": 230,
+   "pitch": 1.1,
+   "tempo": 1.12
+  },
+  "title": "POV: The Group Project Carry"
+ },
+ {
+  "beats": [
+   {
+    "headline": "NEW YEAR\nNEW ME",
+    "img": "06_cj_2026_7.jpg",
+    "motion": "snap",
+    "sfx": "sparkle.wav",
+    "vo": "January first, new year new me. I bought gym clothes, protein, and a personality."
+   },
+   {
+    "headline": "JAN 2",
+    "img": "33_2014_westminster_kennel_club_dog_show_1245.jpg",
+    "motion": "zoom",
+    "sfx": "camera_shutter.wav",
+    "vo": "January second, I walk in like I own the place. Every machine is taken by a guy filming himself."
+   },
+   {
+    "headline": "LEG DAY",
+    "img": "05_heart_pain.jpg",
+    "motion": "shake",
+    "sfx": "bass_hit_short.wav",
+    "vo": "January third, leg day. I cannot sit down. I cannot stand up. I live on the floor now."
+   },
+   {
+    "headline": "REST DAY\nAGAIN",
+    "img": "18_2008_08_20_img_1883_cat_just_yawning.jpg",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "January tenth, rest day. January eleventh, also rest. My muscles are recovering from recovering."
+   },
+   {
+    "headline": "BALANCE",
+    "img": "59_popular_pizzacat.jpg",
+    "motion": "pan",
+    "sfx": "crunch_bite.wav",
+    "vo": "January twentieth, I reward my progress with pizza. Balance is key. I read that somewhere."
+   },
+   {
+    "headline": "SEE YOU\nNEXT JANUARY",
+    "img": "09_chef_cat.jpg",
+    "motion": "snap",
+    "pad": 0.3,
+    "sfx": "chime_crystal.wav",
+    "vo": "February first, see you next January. But hey, at least the gym clothes look great. Who else quit already?"
+   }
+  ],
+  "slug": "03_january_gym",
+  "style": {
+   "cap_y": 1600,
+   "head_color": "#7CFC00",
+   "head_y": 170,
+   "pitch": 1.12,
+   "tempo": 1.14
+  },
+  "title": "January Gym Resolution Arc"
+ },
+ {
+  "beats": [
+   {
+    "headline": "EXPECTATION",
+    "img": "42_beauty_of_dogs.jpg",
+    "motion": "zoom",
+    "sfx": "sparkle.wav",
+    "vo": "Birthday expectations, a surprise party, everyone you love, cake the size of a car."
+   },
+   {
+    "headline": "REALITY",
+    "img": "61_popular_meme.jpg",
+    "motion": "snap",
+    "sfx": "ui_click.wav",
+    "vo": "Birthday reality, three text messages, one is from your dentist, one is a coupon."
+   },
+   {
+    "headline": "MOM SINGS\nTHE WHOLE SONG",
+    "img": "03_sad_emoji.jpg",
+    "motion": "zoom",
+    "sfx": "chime_crystal.wav",
+    "vo": "Your mom calls and sings the whole song. Off key. For four minutes. You just stand there."
+   },
+   {
+    "headline": "HAPPY BIRTHDAY\n...WHO?",
+    "img": "46_0931ga_zoo_in_saint_petersburg.jpg",
+    "motion": "pan",
+    "sfx": "paper_move.wav",
+    "vo": "Work gives you a card signed by people who spelled your name wrong. Twice."
+   },
+   {
+    "headline": "HOW OLD\nARE YOU NOW?",
+    "img": "01_alerted_cat_117884479_2015_cropped_2025.jpg",
+    "motion": "shake",
+    "sfx": "clock_tick.wav",
+    "vo": "Then somebody asks how old you are now, and you have to do math. In public. On your birthday."
+   },
+   {
+    "headline": "CAKE IS CAKE",
+    "img": "01_holding_laugh.jpg",
+    "motion": "snap",
+    "pad": 0.3,
+    "sfx": "bubble_pop.wav",
+    "vo": "But cake is cake. Another year survived. Comment your birthday month, let's find your twin."
+   }
+  ],
+  "slug": "04_birthday_usa",
+  "style": {
+   "cap_y": 1560,
+   "fg_size": 980,
+   "fg_y": 500,
+   "head_color": "#FF6EC7",
+   "head_y": 200,
+   "pitch": 1.08,
+   "tempo": 1.1
+  },
+  "title": "Birthday Expectations vs Reality"
+ },
+ {
+  "beats": [
+   {
+    "headline": "SHOWER\nLAWYER",
+    "img": "02_skeptical_stare.jpg",
+    "motion": "zoom",
+    "sfx": "bass_hit_short.wav",
+    "vo": "I never win arguments in real life. But in the shower? I am undefeated. A lawyer. A genius."
+   },
+   {
+    "headline": "REAL LIFE:\nEMPTY BRAIN",
+    "img": "10_screaming_cat.jpg",
+    "motion": "shake",
+    "sfx": "swipe_short.wav",
+    "vo": "Real argument, someone says one thing and my brain just plays elevator music. Nothing. Empty."
+   },
+   {
+    "headline": "3 HOURS LATER",
+    "img": "05_mind_blown_cat.jpg",
+    "motion": "snap",
+    "sfx": "riser_sweep.wav",
+    "vo": "Three hours later in the shower, the perfect comeback arrives. Devastating. Shakespeare level."
+   },
+   {
+    "headline": "I WIN\nBOTH SIDES",
+    "img": "04_scheming_rat.jpg",
+    "motion": "pan",
+    "sfx": "bubble_pop.wav",
+    "vo": "I rehearse the whole conversation. I play both sides. I win both sides."
+   },
+   {
+    "headline": "COURT IS\nIN SESSION",
+    "img": "08_tiger_cat.jpg",
+    "motion": "zoom",
+    "sfx": "whoosh_fast.wav",
+    "vo": "Then I step out, and the confidence evaporates with the steam. Gone. See you tomorrow, court is in session."
+   },
+   {
+    "headline": "UNDEFEATED",
+    "img": "58_popular_npc_face_close_up.jpg",
+    "motion": "snap",
+    "pad": 0.3,
+    "sfx": "impact_cine.wav",
+    "vo": "Next real argument, I will freeze again. But my shower record? Perfect. Who else is a shower lawyer?"
+   }
+  ],
+  "slug": "05_shower_argument",
+  "style": {
+   "cap_y": 1620,
+   "head_color": "#FF3B30",
+   "head_y": 180,
+   "pitch": 1.12,
+   "tempo": 1.16,
+   "bgm": "sneaky_snitch.mp3"
+  },
+  "title": "Winning Arguments in the Shower"
+ },
+ {
+  "beats": [
+   {
+    "headline": "SMALL JOYS",
+    "img": "41_a_picture_of_a_puppy_american_shepherd_dog.jpg",
+    "motion": "zoom",
+    "sfx": "sparkle.wav",
+    "vo": "Small things that feel absolutely amazing. Number five will heal you."
+   },
+   {
+    "headline": "#1 COLD PILLOW",
+    "img": "51_a_cat_sleeping_on_a_chair.jpg",
+    "motion": "pan",
+    "sfx": "chime_crystal.wav",
+    "vo": "One, cold pillow, warm blanket, rain outside, nowhere to be tomorrow."
+   },
+   {
+    "headline": "#2 FIRST SIP",
+    "img": "43_caught_in_the_splash_zone_when_you_re_jus.jpg",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "Two, the first sip of water when you are actually thirsty. Better than any soda."
+   },
+   {
+    "headline": "#3 PLANS\nCANCELLED",
+    "img": "17_kitty_at_shakespeare_books.jpg",
+    "motion": "snap",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Three, cancelling plans you never wanted to go to. The relief is instant. Pure freedom."
+   },
+   {
+    "headline": "#4 FOUND MONEY",
+    "img": "59_popular_pizzacat.jpg",
+    "motion": "zoom",
+    "sfx": "sparkle.wav",
+    "vo": "Four, finding money in a jacket you forgot about. Past you really loved future you."
+   },
+   {
+    "headline": "#5 CHOSEN",
+    "img": "42_beauty_of_dogs.jpg",
+    "motion": "snap",
+    "pad": 0.3,
+    "sfx": "chime_crystal.wav",
+    "vo": "Five, your pet choosing your lap out of everyone in the room. You won. Comment your small joy."
+   }
+  ],
+  "slug": "06_small_joys",
+  "style": {
+   "cap_y": 1520,
+   "fg_y": 500,
+   "head_color": "#FFB347",
+   "head_y": 240,
+   "pitch": 1.05,
+   "speed": 1.15,
+   "tempo": 1.06,
+   "bgm": "carefree.mp3"
+  },
+  "title": "Small Things That Feel Amazing"
+ },
+ {
+  "beats": [
+   {
+    "headline": "INSTANT\nMOOD RUINERS",
+    "img": "54_popular_grumpy_cat_14349262900.jpg",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "vo": "Things that instantly ruin your mood. Ranked by damage."
+   },
+   {
+    "headline": "LEVEL 1\nTHE TOE",
+    "img": "38_2008_119_ssl27312.jpg",
+    "motion": "shake",
+    "sfx": "impact_cine.wav",
+    "vo": "Level one, stubbing your toe on furniture that has been there for ten years."
+   },
+   {
+    "headline": "LEVEL 2\n1% BATTERY",
+    "img": "11_surprised_cat.jpg",
+    "motion": "zoom",
+    "sfx": "ui_click.wav",
+    "vo": "Level two, your phone at one percent and the charger is in another room. Another country, basically."
+   },
+   {
+    "headline": "LEVEL 3\nLOUD CHEWING",
+    "img": "34_2016_11_19_dogs_in_the_garden_0002_3217112.jpg",
+    "motion": "shake",
+    "sfx": "crunch_bite.wav",
+    "vo": "Level three, someone chewing loudly in a silent room. I can hear your thoughts and your chips."
+   },
+   {
+    "headline": "LEVEL 4\nWET SOCKS",
+    "img": "10_screaming_cat.jpg",
+    "motion": "snap",
+    "pad": 0.35,
+    "sfx": "swipe_short.wav",
+    "vo": "Level four, stepping in water with socks on. That is not anger, that is betrayal by the floor."
+   },
+   {
+    "headline": "FINAL BOSS",
+    "img": "55_popular_grumpy_cat_14512777426.jpg",
+    "motion": "zoom",
+    "pad": 0.3,
+    "sfx": "bass_hit_short.wav",
+    "vo": "Final boss, slow walkers blocking the whole sidewalk. Move. Comment your final boss."
+   }
+  ],
+  "slug": "07_instant_anger",
+  "style": {
+   "cap_y": 1600,
+   "head_color": "#FF4500",
+   "head_y": 170,
+   "pitch": 1.12,
+   "tempo": 1.14,
+   "bgm": "monkeys_spinning_monkeys.mp3"
+  },
+  "title": "Things That Instantly Ruin Your Mood"
+ },
+ {
+  "beats": [
+   {
+    "headline": "ACTUALLY\nHAPPY",
+    "img": "04_capybara_fire.jpg",
+    "motion": "pan",
+    "sfx": "chime_crystal.wav",
+    "vo": "Signs you are actually happy, even if life is not perfect."
+   },
+   {
+    "headline": "PEACEFUL\nALONE",
+    "img": "49_3_year_old_traditional_persian_tomcat.jpg",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "You enjoy your own company. Silence does not scare you anymore, it recharges you."
+   },
+   {
+    "headline": "SMALL LAUGHS",
+    "img": "42_beauty_of_dogs.jpg",
+    "motion": "zoom",
+    "sfx": "sparkle.wav",
+    "vo": "You laugh at small things again. A dog in a hat can fix your whole afternoon."
+   },
+   {
+    "headline": "NO COMPARING",
+    "img": "45_2_rana_temporaria_in_some_pond.jpg",
+    "motion": "pan",
+    "sfx": "chime_crystal.wav",
+    "vo": "You stopped comparing your chapter one to someone else's chapter twenty."
+   },
+   {
+    "headline": "QUIET MIND",
+    "img": "51_a_cat_sleeping_on_a_chair.jpg",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "You sleep without replaying every awkward thing you said since 2015. Mostly."
+   },
+   {
+    "headline": "CALM TUESDAY",
+    "img": "01_holding_laugh.jpg",
+    "motion": "snap",
+    "pad": 0.35,
+    "sfx": "chime_crystal.wav",
+    "vo": "Happiness is not loud. Sometimes it is just a calm Tuesday. Send this to someone who needs it."
+   }
+  ],
+  "slug": "08_actually_happy",
+  "style": {
+   "bg_bright": -0.04,
+   "cap_y": 1500,
+   "fg_y": 520,
+   "head_color": "#A8E6CF",
+   "head_y": 260,
+   "pitch": 1.02,
+   "speed": 1.1,
+   "tempo": 1.02,
+   "bgm": "meditation_impromptu_01.mp3"
+  },
+  "title": "Signs You Are Actually Happy"
+ },
+ {
+  "beats": [
+   {
+    "headline": "NOBODY IS\nCOMING",
+    "img": "01_withered_wojak.jpg",
+    "motion": "zoom",
+    "pad": 0.3,
+    "sfx": "bass_hit_short.wav",
+    "vo": "Nobody is coming to save you. That is not bad news. That is freedom."
+   },
+   {
+    "headline": "DISCIPLINE\n> MOOD",
+    "img": "47_0932ga.jpg",
+    "motion": "pan",
+    "sfx": "clock_tick.wav",
+    "vo": "Motivation is a mood. It shows up when it wants. Discipline shows up when you decide."
+   },
+   {
+    "headline": "ONE UGLY\nFIRST STEP",
+    "img": "27_a_cat_yawn_on_a_motorcycle.jpg",
+    "motion": "zoom",
+    "sfx": "ui_click.wav",
+    "vo": "You do not need a perfect plan. You need one ugly first step, today, not Monday."
+   },
+   {
+    "headline": "ONE YEAR\nFROM NOW",
+    "img": "13_winter_cat_in_a_tree_detail.jpg",
+    "motion": "zoom",
+    "sfx": "riser_sweep.wav",
+    "vo": "A year from now you will wish you started today. That year is coming either way."
+   },
+   {
+    "headline": "DAY ONE",
+    "img": "09_chef_cat.jpg",
+    "motion": "snap",
+    "pad": 0.35,
+    "sfx": "sparkle.wav",
+    "vo": "So cook quietly. Let results make the noise. Comment day one if today is yours."
+   }
+  ],
+  "slug": "09_motivation",
+  "style": {
+   "bg_bright": -0.22,
+   "cap_y": 1480,
+   "fg_size": 920,
+   "fg_y": 560,
+   "head_color": "#FFFFFF",
+   "head_size": 68,
+   "head_y": 300,
+   "pitch": 1.0,
+   "speed": 1.12,
+   "tempo": 1.04,
+   "bgm": "investigations.mp3"
+  },
+  "title": "Nobody Is Coming to Save You"
+ },
+ {
+  "beats": [
+   {
+    "headline": "ADULTING\nCOSTS",
+    "img": "03_shocked_cat.jpg",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "vo": "Adulting costs nobody warned you about. America edition. Number four hurts."
+   },
+   {
+    "headline": "#1 GROCERIES",
+    "img": "59_popular_pizzacat.jpg",
+    "motion": "zoom",
+    "sfx": "ui_click.wav",
+    "vo": "One, groceries. You buy six items and it costs like a concert ticket. Where is the concert?"
+   },
+   {
+    "headline": "#2 HEALTHCARE",
+    "img": "05_heart_pain.jpg",
+    "motion": "shake",
+    "sfx": "impact_cine.wav",
+    "vo": "Two, healthcare. You pay monthly, then pay again to use the thing you paid for."
+   },
+   {
+    "headline": "#3 RENT",
+    "img": "35_00242_perro_y_basurero.jpg",
+    "motion": "pan",
+    "sfx": "swipe_short.wav",
+    "vo": "Three, rent. Half your paycheck for a box where the walls hear your neighbors sneeze."
+   },
+   {
+    "headline": "#4 THE TIP\nSCREEN",
+    "img": "54_popular_grumpy_cat_14349262900.jpg",
+    "motion": "snap",
+    "pad": 0.3,
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Four, tipping. The screen spins around, twenty percent, for handing me a muffin. A muffin."
+   },
+   {
+    "headline": "KIDS WITH\nBILLS",
+    "img": "01_holding_laugh.jpg",
+    "motion": "zoom",
+    "pad": 0.3,
+    "sfx": "bubble_pop.wav",
+    "vo": "We are all just kids with bills pretending to know what a deductible is. Comment your biggest adulting scam."
+   }
+  ],
+  "slug": "10_adulting_costs",
+  "style": {
+   "cap_y": 1580,
+   "head_color": "#FFD700",
+   "head_y": 190,
+   "pitch": 1.1,
+   "tempo": 1.12,
+   "bgm": "fluffing_a_duck.mp3"
+  },
+  "title": "Adulting Costs Nobody Warned You About"
+ }
+]
