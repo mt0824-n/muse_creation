@@ -10,9 +10,9 @@ from faster_whisper import WhisperModel
 
 HERE = Path(__file__).parent
 REPO = HERE.parents[1]
-LIB = REPO / "assets/memes"
-FONT = REPO / "assets/fonts/Montserrat-Black.otf"
-SFX = REPO / "assets/sfx"
+LIB = REPO / "assets_meme_library"
+FONT = REPO / "remotion_template/public/fonts/Montserrat-Black.otf"
+SFX = REPO / "assets/sfx_real"
 SPECS = json.loads((HERE / "specs.json").read_text())
 
 kokoro = Kokoro(os.path.expanduser("~/.models/kokoro/kokoro-v1.0.int8.onnx"),
@@ -118,7 +118,8 @@ def build(spec):
         label = f"[c{j}]"
     if st.get("bgm"):
         fc.append(f"[1:a]atrim=0:{cursor:.2f},volume={st.get('bgm_vol',0.32)},afade=t=out:st={max(0,cursor-1.5):.2f}:d=1.5[bgm]")
-        fc.append("[0:a][bgm]amix=inputs=2:duration=first:normalize=0[mix]")
+        fc.append(f"[0:a]volume={st.get('voice_vol',1.0)}[voice]")
+        fc.append("[voice][bgm]amix=inputs=2:duration=first:normalize=0[mix]")
         fc.append("[mix]loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.80:level=disabled:attack=3:release=40[aout]")
     else:
         fc.append("[0:a]loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.80:level=disabled:attack=3:release=40[aout]")

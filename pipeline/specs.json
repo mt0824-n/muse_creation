@@ -574,5 +574,2366 @@
    "bgm": "fluffing_a_duck.mp3"
   },
   "title": "Adulting Costs Nobody Warned You About"
+ },
+ {
+  "slug": "11_five_armies",
+  "title": "Your Excuses Are Losing the War",
+  "style": {
+   "head_color": "#FFD93D",
+   "head_y": 280,
+   "head_size": 72,
+   "cap_y": 1500,
+   "fg_size": 940,
+   "fg_y": 540,
+   "bg_bright": -0.25,
+   "speed": 1.16,
+   "tempo": 1.08,
+   "pitch": 1.02,
+   "bgm": "five_armies.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "61_popular_meme.jpg",
+    "headline": "THE WAR\nIS YOU",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "pad": 0.3,
+    "vo": "The enemy is not out there. The enemy is the version of you that keeps saying tomorrow."
+   },
+   {
+    "img": "03_chat_tigr_josselin_01.jpg",
+    "headline": "EXCUSES\nDON'T FIGHT",
+    "motion": "zoom",
+    "sfx": "impact_cine.wav",
+    "vo": "Your excuses have never won a single battle. They only delay the war you already know you must fight."
+   },
+   {
+    "img": "16_combat_the_cat_5689943295.jpg",
+    "headline": "TRAIN\nIN SILENCE",
+    "motion": "pan",
+    "sfx": "riser_sweep.wav",
+    "vo": "So train in silence. Study when nobody claps. Build when nobody watches. That is where armies are made."
+   },
+   {
+    "img": "13_winter_cat_in_a_tree_detail.jpg",
+    "headline": "ONE YEAR\nOF WAR",
+    "motion": "zoom",
+    "sfx": "whoosh_fast.wav",
+    "vo": "Give it one year of real war against your old habits, and you will not recognise the person in the mirror."
+   },
+   {
+    "img": "09_chef_cat.jpg",
+    "headline": "MARCH\nTODAY",
+    "motion": "snap",
+    "sfx": "sparkle.wav",
+    "pad": 0.35,
+    "vo": "March today. Not Monday. Today. Comment march if you are done negotiating with excuses."
+   }
+  ]
+ },
+ {
+  "slug": "12_ranking_resolutions",
+  "title": "Ranking New Year Resolutions by How Fast You Quit",
+  "style": {
+   "head_color": "#FFD93D",
+   "head_y": 230,
+   "head_size": 74,
+   "cap_y": 1520,
+   "fg_size": 1020,
+   "fg_y": 460,
+   "bg_bright": -0.12,
+   "speed": 1.24,
+   "tempo": 1.12,
+   "pitch": 1.1,
+   "bgm": "merry_go.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "11_surprised_cat.jpg",
+    "headline": "RANKING\nRESOLUTIONS",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "vo": "Ranking New Year resolutions by how fast you quit them. Number five will hurt."
+   },
+   {
+    "img": "41_a_picture_of_a_puppy_american_shepherd_dog.jpg",
+    "headline": "#5 READ\nMORE",
+    "motion": "zoom",
+    "sfx": "flip_whoosh.wav",
+    "vo": "Number five, read more books. You bought three. You opened none. They are decor now."
+   },
+   {
+    "img": "43_caught_in_the_splash_zone_when_you_re_jus.jpg",
+    "headline": "#4 DRINK\nWATER",
+    "motion": "pan",
+    "sfx": "bubble_pop.wav",
+    "vo": "Number four, drink more water. Dead by January third. Coffee is not water, bestie."
+   },
+   {
+    "img": "18_2008_08_20_img_1883_cat_just_yawning.jpg",
+    "headline": "#3 WAKE UP\nEARLY",
+    "motion": "shake",
+    "sfx": "clock_tick.wav",
+    "vo": "Number three, wake up at five A M. One snooze and suddenly it is noon."
+   },
+   {
+    "img": "54_popular_grumpy_cat_14349262900.jpg",
+    "headline": "#2 SAVE\nMONEY",
+    "motion": "zoom",
+    "sfx": "impact_cine.wav",
+    "vo": "Number two, save money. Then one sale appeared and your wallet filed for divorce."
+   },
+   {
+    "img": "10_screaming_cat.jpg",
+    "headline": "#1 THE GYM\nEVERY DAY",
+    "motion": "snap",
+    "sfx": "sparkle.wav",
+    "vo": "Number one, gym every day. Quit by January second. Which one did you quit first? Comment it.",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "13_pov_battery_1",
+  "title": "POV: Your Phone Battery Hits 1 Percent",
+  "style": {
+   "head_color": "#00E5FF",
+   "head_y": 250,
+   "head_size": 78,
+   "cap_y": 1500,
+   "fg_size": 1000,
+   "fg_y": 480,
+   "bg_bright": -0.18,
+   "speed": 1.28,
+   "tempo": 1.14,
+   "pitch": 1.12,
+   "bgm": "sneaky_snitch.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "10_surprised_cat_at_night.jpg",
+    "headline": "1% BATTERY\nPOV",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "vo": "P O V, your phone battery hits one percent, and suddenly you are in a survival movie."
+   },
+   {
+    "img": "04_scheming_rat.jpg",
+    "headline": "CLOSE\nEVERYTHING",
+    "motion": "zoom",
+    "sfx": "ui_click.wav",
+    "vo": "You close every app like that will save you. It will not. But hope is free."
+   },
+   {
+    "img": "05_mind_blown_cat.jpg",
+    "headline": "BRIGHTNESS\nZERO",
+    "motion": "pan",
+    "sfx": "swipe_short.wav",
+    "vo": "Brightness to zero. Now you cannot see the screen, but the phone is alive. Technically."
+   },
+   {
+    "img": "46_0931ga_zoo_in_saint_petersburg.jpg",
+    "headline": "WHERE IS\nA CHARGER",
+    "motion": "shake",
+    "sfx": "whoosh_fast.wav",
+    "vo": "You start scanning strangers like, who here owns a charger and a kind heart?"
+   },
+   {
+    "img": "09_crying_homework.jpg",
+    "headline": "IT DIES\nANYWAY",
+    "motion": "snap",
+    "sfx": "impact_cine.wav",
+    "vo": "It dies anyway, mid text. What was your last one percent message? Comment it.",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "14_feels_illegal_2",
+  "title": "Things That Feel Illegal Part 2",
+  "style": {
+   "head_color": "#FF5252",
+   "head_y": 240,
+   "head_size": 76,
+   "cap_y": 1540,
+   "fg_size": 1040,
+   "fg_y": 450,
+   "bg_bright": -0.1,
+   "speed": 1.22,
+   "tempo": 1.1,
+   "pitch": 1.08,
+   "bgm": "investigations.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "01_alerted_cat_117884479_2015_cropped_2025.jpg",
+    "headline": "FEELS ILLEGAL\nPART 2",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "vo": "Things that feel illegal but are totally legal, part two. You asked, here we go."
+   },
+   {
+    "img": "02_skeptical_stare.jpg",
+    "headline": "LEAVING WITH\nNO BAG",
+    "motion": "zoom",
+    "sfx": "paper_move.wav",
+    "vo": "Walking out of a store empty handed, holding your receipt like a shield."
+   },
+   {
+    "img": "12_surprised_young_cat.jpg",
+    "headline": "YOUR NAME\nCALLED",
+    "motion": "pan",
+    "sfx": "riser_sweep.wav",
+    "vo": "Hearing your name in public and instantly reviewing every crime you never did."
+   },
+   {
+    "img": "33_2014_westminster_kennel_club_dog_show_1245.jpg",
+    "headline": "SITTING IN\nTHE FRONT",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Sitting in the front row of an empty cinema. Bold. Suspicious. Legal."
+   },
+   {
+    "img": "01_holding_laugh.jpg",
+    "headline": "TAKING THE\nLAST ONE",
+    "motion": "snap",
+    "sfx": "sparkle.wav",
+    "vo": "Taking the last slice while everyone says, no, you have it. Which one feels most illegal?",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "15_you_too_waiter",
+  "title": "Why Do We Say 'You Too' When the Waiter Says Enjoy Your Meal",
+  "style": {
+   "head_color": "#FF9F1C",
+   "head_y": 220,
+   "head_size": 72,
+   "cap_y": 1520,
+   "fg_size": 980,
+   "fg_y": 470,
+   "bg_bright": -0.14,
+   "speed": 1.2,
+   "tempo": 1.09,
+   "pitch": 1.07,
+   "bgm": "fluffing_a_duck.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "07_chef_cat.jpg",
+    "headline": "YOU TOO??\nWHY",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "vo": "Why do we say you too when the waiter says, enjoy your meal? Let us investigate."
+   },
+   {
+    "img": "03_shocked_cat.jpg",
+    "headline": "BRAIN ON\nAUTOPILOT",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "Your brain hears kindness, and autopilot replies before logic can stop it."
+   },
+   {
+    "img": "58_popular_npc_face_close_up.jpg",
+    "headline": "NPC\nDIALOGUE",
+    "motion": "pan",
+    "sfx": "ui_click.wav",
+    "vo": "It is N P C dialogue. Enjoy your meal. You too. Quest failed successfully."
+   },
+   {
+    "img": "47_0932ga.jpg",
+    "headline": "THE STARE\nAFTER",
+    "motion": "shake",
+    "sfx": "clock_tick.wav",
+    "vo": "Then comes the stare. You both know. Nobody says anything. The food arrives."
+   },
+   {
+    "img": "59_popular_pizzacat.jpg",
+    "headline": "WE ALL\nDO IT",
+    "motion": "snap",
+    "sfx": "sparkle.wav",
+    "vo": "We have all done it. What is your most embarrassing autopilot reply? Comment yours.",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "16_day1_1000_subs",
+  "title": "Day 1 of Posting Until 1,000 Subscribers",
+  "style": {
+   "head_color": "#69F0AE",
+   "head_y": 240,
+   "head_size": 76,
+   "cap_y": 1500,
+   "fg_size": 1000,
+   "fg_y": 480,
+   "bg_bright": -0.16,
+   "speed": 1.18,
+   "tempo": 1.08,
+   "pitch": 1.05,
+   "bgm": "undaunted.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "61_popular_meme.jpg",
+    "headline": "DAY 1\nUNTIL 1,000",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "vo": "Day one of posting every day until this channel hits one thousand subscribers."
+   },
+   {
+    "img": "02_blank_wojak.jpg",
+    "headline": "STARTING\nFROM 6",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "We are starting from six subscribers. Six. My group chat is bigger than this."
+   },
+   {
+    "img": "16_combat_the_cat_5689943295.jpg",
+    "headline": "NO DAYS\nOFF",
+    "motion": "pan",
+    "sfx": "riser_sweep.wav",
+    "vo": "No days off. Lists, rankings, P O V stories, whatever it takes to grow."
+   },
+   {
+    "img": "42_beauty_of_dogs.jpg",
+    "headline": "YOU WERE\nEARLY",
+    "motion": "zoom",
+    "sfx": "chime_crystal.wav",
+    "vo": "If you are watching this, you were here before it was cool. That counts."
+   },
+   {
+    "img": "09_chef_cat.jpg",
+    "headline": "DAY 2\nTOMORROW",
+    "motion": "snap",
+    "sfx": "sparkle.wav",
+    "vo": "Day two drops tomorrow. How many days do you think this takes? Guess in the comments.",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "17_ranking_bills",
+  "title": "Ranking Bills by How Much They Hurt",
+  "style": {
+   "head_color": "#FFD93D",
+   "head_y": 230,
+   "head_size": 74,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 460,
+   "bg_bright": -0.2,
+   "speed": 1.26,
+   "tempo": 1.13,
+   "pitch": 1.11,
+   "bgm": "scheming_weasel_faster.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "55_popular_grumpy_cat_14512777426.jpg",
+    "headline": "RANKING\nBILLS",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "vo": "Ranking bills by how much they hurt. Adults, this one is personal."
+   },
+   {
+    "img": "35_00242_perro_y_basurero.jpg",
+    "headline": "#5 PHONE\nBILL",
+    "motion": "zoom",
+    "sfx": "ui_click.wav",
+    "vo": "Number five, phone bill. Annoying, but at least the phone brings memes."
+   },
+   {
+    "img": "45_2_rana_temporaria_in_some_pond.jpg",
+    "headline": "#4 ELECTRIC\nBILL",
+    "motion": "pan",
+    "sfx": "bubble_pop.wav",
+    "vo": "Number four, electric bill. You turned off one light and saved four cents."
+   },
+   {
+    "img": "08_tiger_cat.jpg",
+    "headline": "#3 GROCERIES",
+    "motion": "shake",
+    "sfx": "crunch_bite.wav",
+    "vo": "Number three, groceries. Three items, forty dollars. The cart is judging you."
+   },
+   {
+    "img": "01_withered_wojak.jpg",
+    "headline": "#2 CAR\nINSURANCE",
+    "motion": "zoom",
+    "sfx": "impact_cine.wav",
+    "vo": "Number two, car insurance. You pay every month for a crash you pray never happens."
+   },
+   {
+    "img": "10_screaming_cat.jpg",
+    "headline": "#1 RENT\nDAY",
+    "motion": "snap",
+    "sfx": "sparkle.wav",
+    "vo": "Number one, rent. Half your paycheck, gone, for walls you do not own. Which bill hurts you most?",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "18_january_vs_february_gym",
+  "title": "January Gym People vs February Gym People",
+  "style": {
+   "head_color": "#40C4FF",
+   "head_y": 230,
+   "head_size": 74,
+   "cap_y": 1520,
+   "fg_size": 1040,
+   "fg_y": 450,
+   "bg_bright": -0.12,
+   "speed": 1.24,
+   "tempo": 1.11,
+   "pitch": 1.09,
+   "bgm": "pixelland.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "03_chat_tigr_josselin_01.jpg",
+    "headline": "JANUARY VS\nFEBRUARY GYM",
+    "motion": "snap",
+    "sfx": "bass_hit_short.wav",
+    "vo": "January gym people versus February gym people. The difference is brutal."
+   },
+   {
+    "img": "16_combat_the_cat_5689943295.jpg",
+    "headline": "JANUARY:\nNEW GEAR",
+    "motion": "zoom",
+    "sfx": "riser_sweep.wav",
+    "vo": "January you: new shoes, new bottle, protein shake, main character energy."
+   },
+   {
+    "img": "41_a_picture_of_a_puppy_american_shepherd_dog.jpg",
+    "headline": "JANUARY:\n5 A M CLUB",
+    "motion": "pan",
+    "sfx": "camera_shutter.wav",
+    "vo": "January you at five A M, posting gym selfies like a fitness influencer."
+   },
+   {
+    "img": "51_a_cat_sleeping_on_a_chair.jpg",
+    "headline": "FEBRUARY:\nTHE COUCH",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "February you: the couch has custody now. The gym bag is a doorstop."
+   },
+   {
+    "img": "18_2008_08_20_img_1883_cat_just_yawning.jpg",
+    "headline": "FEBRUARY:\nNEXT MONDAY",
+    "motion": "snap",
+    "sfx": "sparkle.wav",
+    "vo": "February you says, I will restart Monday. Which Monday? Nobody knows. Are you January or February?",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "19_ranking_school_subjects",
+  "title": "Ranking School Subjects by Uselessness in Real Life",
+  "style": {
+   "head_color": "#FFD93D",
+   "head_y": 230,
+   "head_size": 74,
+   "cap_y": 1520,
+   "fg_size": 1020,
+   "fg_y": 460,
+   "bg_bright": -0.14,
+   "speed": 1.22,
+   "tempo": 1.11,
+   "pitch": 1.09,
+   "bgm": "cold_funk.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "149_school_office_wenger_backpack.jpg",
+    "headline": "RANKING SCHOOL\nSUBJECTS",
+    "motion": "snap",
+    "sfx": "transition_snap.wav",
+    "vo": "Ranking school subjects by how useless they are in real life. Number one is undefeated."
+   },
+   {
+    "img": "120_retro_tech_phones_woman_typing_on_a_vintage_typewriter_rotary_.jpg",
+    "headline": "#5 ENGLISH\nESSAYS",
+    "motion": "pan",
+    "sfx": "typekey_soft.wav",
+    "vo": "Number five, English essays. I have never written five paragraphs about a poem to buy groceries."
+   },
+   {
+    "img": "116_space_astronaut_edwin_aldrin_descends_the_lunar_mo.jpg",
+    "headline": "#4 PHYSICS\nFORMULAS",
+    "motion": "zoom",
+    "sfx": "air_zoom.wav",
+    "vo": "Number four, physics formulas. Unless you are landing on the moon, gravity handles itself."
+   },
+   {
+    "img": "124_money_coins_india_chandragupta_ii_gupta_period_coin_with.jpg",
+    "headline": "#3 HISTORY\nDATES",
+    "motion": "zoom",
+    "sfx": "paper_move.wav",
+    "vo": "Number three, history dates. I remember my own birthday sometimes. Fourteen ninety two? Gone."
+   },
+   {
+    "img": "118_retro_tech_phones_british_made_antique_rotary_telephone.jpg",
+    "headline": "#2 GEOMETRY\nPROOFS",
+    "motion": "shake",
+    "sfx": "marker_line.wav",
+    "vo": "Number two, geometry proofs. Prove the triangle is a triangle. Sir, it is right there."
+   },
+   {
+    "img": "74_money_coins_this_is_a_stack_of_gold_coins.jpg",
+    "headline": "#1 TAXES??\nNEVER TAUGHT",
+    "motion": "snap",
+    "sfx": "impact_cine.wav",
+    "vo": "And number one, the subject they never taught: taxes, rent, and how money actually works."
+   },
+   {
+    "img": "92_owls_eastern_screech_owl.jpg",
+    "headline": "SIDE QUEST\nCURRICULUM",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Teachers, I respect you, but some of this curriculum was a side quest with no reward."
+   },
+   {
+    "img": "156_coffee_espresso_machiato_lrm_20260212_142211.jpg",
+    "headline": "NEVER TAUGHT:\nREAL LIFE",
+    "motion": "pan",
+    "sfx": "swipe_short.wav",
+    "vo": "Meanwhile nobody taught us how to do laundry, book a doctor, or read a payslip."
+   },
+   {
+    "img": "123_monkeys_samango_monkey_cercopithecus_mitis_erythrarc.jpg",
+    "headline": "CURSIVE??",
+    "motion": "snap",
+    "sfx": "flip_whoosh.wav",
+    "vo": "And do not get me started on cursive. My signature is just a confident scribble now."
+   },
+   {
+    "img": "134_frogs_golden_eyed_tree_frog_agalychnis_annae_1.jpg",
+    "headline": "POWERHOUSE\nOF THE CELL",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "The mitochondria is the powerhouse of the cell. Great. Still cannot fix a leaking tap."
+   },
+   {
+    "img": "72_monkeys_portrait_of_langur.jpg",
+    "headline": "USELESS OR\nESSENTIAL?",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Meanwhile algebra is still waiting for its moment. Which subject was most useless for you? Comment it.",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "20_pov_alarm_holiday",
+  "title": "POV Your Alarm Goes Off on a Holiday",
+  "style": {
+   "head_color": "#40C4FF",
+   "head_y": 230,
+   "head_size": 74,
+   "cap_y": 1520,
+   "fg_size": 1000,
+   "fg_y": 460,
+   "bg_bright": -0.14,
+   "speed": 1.14,
+   "tempo": 1.06,
+   "pitch": 1.04,
+   "bgm": "airport_lounge.mp3",
+   "bgm_vol": 0.8,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "109_winter_snow_snowman_in_cp_40920.jpg",
+    "headline": "POV: ALARM ON\nA HOLIDAY",
+    "motion": "snap",
+    "sfx": "clock_tick.wav",
+    "vo": "POV, your alarm goes off on a holiday. At six A M. For no reason."
+   },
+   {
+    "img": "91_owls_eastern_screech_owl_rehabilitated_after_eye_.jpg",
+    "headline": "WHO SET\nTHIS?",
+    "motion": "shake",
+    "sfx": "ui_click.wav",
+    "vo": "You stare at it like it betrayed you personally. Past you set this. Past you is cancelled."
+   },
+   {
+    "img": "139_beach_summer_sunset_at_noronhas_beach.jpg",
+    "headline": "NO WORK.\nNO SCHOOL.",
+    "motion": "pan",
+    "sfx": "swoosh_small.wav",
+    "vo": "Then it hits you. No work. No school. Nowhere to be. Pure freedom."
+   },
+   {
+    "img": "88_capybara_cattle_tyrant_machetornis_rixosa_on_capybara.jpg",
+    "headline": "BACK TO\nSLEEP",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "You roll over like royalty. That second sleep hits different. It is the best sleep of your life."
+   },
+   {
+    "img": "93_owls_mottled_wood_owl_in_bhigwan_august_2025_by_t.jpg",
+    "headline": "CHECKLIST:\nALL CLEAR",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Your brain runs the full checklist in two seconds. Work? No. School? No. Flight? Definitely no."
+   },
+   {
+    "img": "111_winter_snow_an_artificial_snowman.jpg",
+    "headline": "SWEET\nRELIEF",
+    "motion": "pan",
+    "sfx": "swipe_short.wav",
+    "vo": "That little panic makes the relief ten times sweeter. You earned this lie in."
+   },
+   {
+    "img": "96_penguins_adelie_penguins_in_the_south_shetland_island.jpg",
+    "headline": "NO GROUP\nCHAT",
+    "motion": "snap",
+    "sfx": "flip_whoosh.wav",
+    "vo": "Sunlight through the curtains, no group chat blowing up, nowhere to perform being productive."
+   },
+   {
+    "img": "89_capybara_yellow_headed_caracara_milvago_chimachima_on.jpg",
+    "headline": "PROTECTED\nSLEEP",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "Honestly, holiday sleep should be a protected species."
+   },
+   {
+    "img": "136_coffee_a_small_cup_of_coffee.jpg",
+    "headline": "WAKE UP\nWHEN YOU WANT",
+    "motion": "zoom",
+    "sfx": "chime_crystal.wav",
+    "vo": "You wake up at noon, coffee in hand, zero guilt. What time do you wake up on holidays?",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "21_feels_illegal_3",
+  "title": "Things That Feel Illegal Part 3",
+  "style": {
+   "head_color": "#FF5252",
+   "head_y": 230,
+   "head_size": 74,
+   "cap_y": 1520,
+   "fg_size": 1040,
+   "fg_y": 460,
+   "bg_bright": -0.14,
+   "speed": 1.26,
+   "tempo": 1.13,
+   "pitch": 1.11,
+   "bgm": "digital_lemonade.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "154_coffee_espresso_coffee_01.jpg",
+    "headline": "FEELS ILLEGAL\nPART 3",
+    "motion": "snap",
+    "sfx": "transition_snap.wav",
+    "vo": "Things that feel illegal but are totally legal, part three."
+   },
+   {
+    "img": "155_coffee_la_marzocco_espressobryggare_espresso_machin.jpg",
+    "headline": "MAKING COFFEE\nAT 3 PM",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Making coffee at three P M like sleep is just a suggestion."
+   },
+   {
+    "img": "82_weather_lightning_in_dallas_2015.jpg",
+    "headline": "ENJOYING\nA STORM",
+    "motion": "shake",
+    "sfx": "impact_cine.wav",
+    "vo": "Standing at the window enjoying a storm like you ordered it."
+   },
+   {
+    "img": "83_weather_sheet_lightning_over_mt_wellington.jpg",
+    "headline": "WALKING PAST\nPOLICE",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Walking past a police car while doing absolutely nothing wrong."
+   },
+   {
+    "img": "84_weather_mammatus_clouds_and_lightning_ahead_of_a_severe_.jpg",
+    "headline": "THE LAST\nSLICE",
+    "motion": "pan",
+    "sfx": "swipe_short.wav",
+    "vo": "And taking the last slice while everyone says, no, you have it."
+   },
+   {
+    "img": "131_weather_ring_billed_gull_and_a_rainbow_52910.jpg",
+    "headline": "WHICH FEELS\nMOST ILLEGAL?",
+    "motion": "zoom",
+    "sfx": "sparkle.wav",
+    "vo": "And leaving work while it is still sunny outside. Which one feels most illegal?",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "22_ranking_notifications",
+  "title": "Ranking Phone Notifications by Anxiety Level",
+  "style": {
+   "head_color": "#B388FF",
+   "head_y": 230,
+   "head_size": 74,
+   "cap_y": 1520,
+   "fg_size": 1020,
+   "fg_y": 460,
+   "bg_bright": -0.14,
+   "speed": 1.24,
+   "tempo": 1.12,
+   "pitch": 1.1,
+   "bgm": "chase.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "119_retro_tech_phones_rotary_telephone_portsmouth_city_museum.jpg",
+    "headline": "RANKING\nNOTIFICATIONS",
+    "motion": "snap",
+    "sfx": "ui_click.wav",
+    "vo": "Ranking phone notifications by anxiety level. The top one ruins whole days."
+   },
+   {
+    "img": "151_food_big_mac_hamburger.jpg",
+    "headline": "#5 FOOD IS\nON ITS WAY",
+    "motion": "pan",
+    "sfx": "swipe_short.wav",
+    "vo": "Number five, your food is on its way. Zero anxiety. Pure happiness. Elite notification."
+   },
+   {
+    "img": "125_money_coins_447_xianfeng_coins_large_denomination_coins_.jpg",
+    "headline": "#4 LOW\nBALANCE",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Number four, low balance alert. You knew. The bank just wanted to say it out loud."
+   },
+   {
+    "img": "150_school_office_military_backpack_01.jpg",
+    "headline": "#3 TEACHER\nPOSTED GRADES",
+    "motion": "shake",
+    "sfx": "paper_move.wav",
+    "vo": "Number three, grades have been posted. Heart rate: one eighty. You have not even opened it."
+   },
+   {
+    "img": "142_city_night_price_building_illuminated_at_night_in_quebe.jpg",
+    "headline": "#2 MOM:\nCALL ME",
+    "motion": "zoom",
+    "sfx": "clock_tick.wav",
+    "vo": "Number two, mom texts: call me. No context. You are suddenly guilty of crimes you never committed."
+   },
+   {
+    "img": "81_weather_port_and_lighthouse_overnight_storm_with_lightni.jpg",
+    "headline": "#1 WE NEED\nTO TALK",
+    "motion": "snap",
+    "sfx": "impact_cine.wav",
+    "vo": "And number one, we need to talk. Four words. Instant panic. Your whole life flashes."
+   },
+   {
+    "img": "143_city_night_chateau_frontenac_illuminated_at_night_in_qu.jpg",
+    "headline": "STOMACH\nDROP",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Your phone buzzes and your stomach drops before your brain even reads it. That is modern life."
+   },
+   {
+    "img": "80_cars_malta_classic_car_museum_20231205_162720.jpg",
+    "headline": "DELIVERED??\nWHERE",
+    "motion": "pan",
+    "sfx": "swipe_short.wav",
+    "vo": "Honourable mention: your package was delivered, but the photo shows someone else's door."
+   },
+   {
+    "img": "68_frogs_frog_220070971.jpg",
+    "headline": "5 PERCENT\nBATTERY",
+    "motion": "snap",
+    "sfx": "flip_whoosh.wav",
+    "vo": "And battery at five percent when you are nowhere near a charger. Pure horror movie energy."
+   },
+   {
+    "img": "79_cars_classic_car_show_boscawen_street_truro_cornwall_.jpg",
+    "headline": "SEEN 2H AGO",
+    "motion": "zoom",
+    "sfx": "clock_tick.wav",
+    "vo": "And being left on seen for two hours after sending something risky. The silence is loud."
+   },
+   {
+    "img": "147_gym_sky_soldier_executes_the_kettlebell_carry_du.jpg",
+    "headline": "YOUR STORAGE\nIS FULL",
+    "motion": "shake",
+    "sfx": "ui_click.wav",
+    "vo": "Storage full, right when you need to record the best moment of your life. Classic."
+   },
+   {
+    "img": "85_dog_expressions_dog_smiling_image.jpg",
+    "headline": "WHICH ONE\nGETS YOU?",
+    "motion": "zoom",
+    "sfx": "chime_crystal.wav",
+    "vo": "Bonus calm: a dog smiling at you. Which notification gives you the most anxiety? Comment it.",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "23_small_wins_lottery",
+  "title": "Small Wins That Feel Like Winning the Lottery",
+  "style": {
+   "head_color": "#69F0AE",
+   "head_y": 230,
+   "head_size": 74,
+   "cap_y": 1520,
+   "fg_size": 1000,
+   "fg_y": 460,
+   "bg_bright": -0.14,
+   "speed": 1.18,
+   "tempo": 1.08,
+   "pitch": 1.06,
+   "bgm": "latin_industries.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "128_cars_bcer_street_car_1904_model.jpg",
+    "headline": "SMALL WINS,\nBIG FEELINGS",
+    "motion": "snap",
+    "sfx": "chime_crystal.wav",
+    "vo": "Small wins that feel like winning the lottery. Number three is elite."
+   },
+   {
+    "img": "78_cars_classic_car_in_havana.jpg",
+    "headline": "GREEN LIGHTS\nALL THE WAY",
+    "motion": "pan",
+    "sfx": "swoosh_small.wav",
+    "vo": "Hitting every green light on your drive. You are the main character now."
+   },
+   {
+    "img": "100_food_pizza_vegetarian_pizza.jpg",
+    "headline": "EXTRA FRIES\nIN THE BAG",
+    "motion": "zoom",
+    "sfx": "crunch_bite.wav",
+    "vo": "Finding extra fries at the bottom of the bag. Free fries taste better. Science."
+   },
+   {
+    "img": "94_penguins_2019_03_03_chinstrap_penguin_on_barrientos_i.jpg",
+    "headline": "CANCELLED PLANS\nYOU HATED",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "Plans get cancelled that you secretly wanted cancelled. Instant holiday."
+   },
+   {
+    "img": "87_dog_expressions_dog_smiling_at_the_camera_reta_buenos_aires_.jpg",
+    "headline": "PASSWORD:\nFIRST TRY",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Remembering the password on the first try. First. Try. Who is she."
+   },
+   {
+    "img": "128_cars_bcer_street_car_1904_model.jpg",
+    "headline": "PERFECT\nBUS TIMING",
+    "motion": "pan",
+    "sfx": "swipe_short.wav",
+    "vo": "The bus arriving the exact second you reach the stop. Public transport royalty."
+   },
+   {
+    "img": "130_weather_rainbow_lorikeet_trichoglossus_moluccanus_mo.jpg",
+    "headline": "YOUR SONG\nIN A SHOP",
+    "motion": "snap",
+    "sfx": "flip_whoosh.wav",
+    "vo": "And your favourite song playing in a random shop. Instant main character soundtrack."
+   },
+   {
+    "img": "141_beach_summer_miami_beach_canal_sunset_islands.jpg",
+    "headline": "FRIDAY + PAYDAY\n+ SUNSET",
+    "motion": "zoom",
+    "sfx": "sparkle.wav",
+    "vo": "Friday, payday, and a sunset at the same time. What is your small win? Tell me.",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "24_fridge_again",
+  "title": "Why Do We Check the Fridge Again 5 Minutes Later",
+  "style": {
+   "head_color": "#FF9F1C",
+   "head_y": 230,
+   "head_size": 74,
+   "cap_y": 1520,
+   "fg_size": 1040,
+   "fg_y": 460,
+   "bg_bright": -0.14,
+   "speed": 1.26,
+   "tempo": 1.13,
+   "pitch": 1.11,
+   "bgm": "funk_game_loop.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "101_food_pizza_supreme_pizza.jpg",
+    "headline": "THE FRIDGE\nCHECK",
+    "motion": "snap",
+    "sfx": "transition_snap.wav",
+    "vo": "Why do we check the fridge again five minutes later?"
+   },
+   {
+    "img": "102_food_pizza_pizza_de_el_imperio_de_la_pizza_buenos_aires.jpg",
+    "headline": "NOTHING\nCHANGED",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Nothing changed. The pizza did not respawn. The leftovers did not level up."
+   },
+   {
+    "img": "121_monkeys_green_monkey_chlorocebus_sabaeus_juvenile_he.jpg",
+    "headline": "MAYBE NOW?",
+    "motion": "shake",
+    "sfx": "flip_whoosh.wav",
+    "vo": "But maybe now something appeared. Hope is a powerful seasoning."
+   },
+   {
+    "img": "67_frogs_set_frog_on_a_leaf_2.jpg",
+    "headline": "DID IT\nRESPAWN?",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Maybe the cheese moved. Maybe a snack spawned while you were gone."
+   },
+   {
+    "img": "135_frogs_the_green_and_golden_bell_frog.jpg",
+    "headline": "IT IS ABOUT\nHOPE",
+    "motion": "pan",
+    "sfx": "swipe_short.wav",
+    "vo": "At this point it is not about food. It is about hope."
+   },
+   {
+    "img": "86_dog_expressions_a_dog_smile.jpg",
+    "headline": "HOW MANY\nCHECKS?",
+    "motion": "zoom",
+    "sfx": "bubble_pop.wav",
+    "vo": "We are not hungry. We are just checking for a plot twist. How many fridge checks per night?",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "25_day2_1000_subs",
+  "title": "Day 2 of Posting Until 1,000 Subscribers",
+  "style": {
+   "head_color": "#FFD93D",
+   "head_y": 230,
+   "head_size": 74,
+   "cap_y": 1520,
+   "fg_size": 1000,
+   "fg_y": 460,
+   "bg_bright": -0.14,
+   "speed": 1.16,
+   "tempo": 1.07,
+   "pitch": 1.04,
+   "bgm": "the_builder.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "112_usa_landmarks_new_york_city_new_york_usa_statue_of_liberty.jpg",
+    "headline": "DAY 2 OF\n1,000 SUBS",
+    "motion": "snap",
+    "sfx": "riser_sweep.wav",
+    "vo": "Day two of posting until one thousand subscribers. Here is what I learned already."
+   },
+   {
+    "img": "117_space_bruce_mccandless_ii_during_eva_in_1984.jpg",
+    "headline": "LESSON 1:\nHOOK FAST",
+    "motion": "zoom",
+    "sfx": "air_zoom.wav",
+    "vo": "Lesson one: the first second is everything. If they swipe, nothing else matters."
+   },
+   {
+    "img": "133_frogs_variegated_golden_frog_mantella_baroni_ranom.jpg",
+    "headline": "LESSON 2:\nBE ORIGINAL",
+    "motion": "pan",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Lesson two: original beats reposted. Same meme, new angle, every single time."
+   },
+   {
+    "img": "145_gym_ukasz_klonowski_zawody_hardstyle_kettlebell_.jpg",
+    "headline": "LESSON 3:\nSHOW UP DAILY",
+    "motion": "zoom",
+    "sfx": "impact_cine.wav",
+    "vo": "Lesson three: motivation is fake. Showing up daily is the whole strategy."
+   },
+   {
+    "img": "115_space_nasa_astronaut_leland_d_melvin_with_his_dogs.jpg",
+    "headline": "LESSON 4:\nVARIETY",
+    "motion": "zoom",
+    "sfx": "ui_pop_dry.wav",
+    "vo": "Lesson four: variety matters. New images, new music, new lengths, same mission."
+   },
+   {
+    "img": "146_gym_kettlebell_swing_with_arms_fully_extended.jpg",
+    "headline": "FLOPS ARE\nDATA",
+    "motion": "pan",
+    "sfx": "swipe_short.wav",
+    "vo": "Some videos will flop. That is data, not failure. We adjust and post again."
+   },
+   {
+    "img": "113_usa_landmarks_statue_of_liberty_ny.jpg",
+    "headline": "SUDDENLY\nCLOSE",
+    "motion": "snap",
+    "sfx": "flip_whoosh.wav",
+    "vo": "One thousand subscribers sounds far until the day it suddenly is not."
+   },
+   {
+    "img": "95_penguins_penguin_in_antarctica_jumping_out_of_the_wat.jpg",
+    "headline": "DAY 3\nTOMORROW",
+    "motion": "snap",
+    "sfx": "chime_crystal.wav",
+    "vo": "We started at six subscribers. The climb is on. Guess what day we hit one thousand.",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "26_quiz_genius_5",
+  "title": "Only Geniuses Get 5/5 🧠",
+  "style": {
+   "head_color": "#FFD93D",
+   "head_y": 190,
+   "head_size": 88,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.12,
+   "speed": 1.24,
+   "tempo": 1.12,
+   "pitch": 1.1,
+   "bgm": "mining_by_moonlight.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "91_owls_eastern_screech_owl_rehabilitated_after_eye_.jpg",
+    "headline": "ONLY GENIUSES\nGET 5/5",
+    "vo": "Only geniuses get five out of five. Question five breaks everyone. No pausing. No cheating. Your score goes in the comments.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "92_owls_eastern_screech_owl.jpg",
+    "headline": "QUESTION 1",
+    "vo": "One. How many months have twenty eight days? Think fast. Most people rush this one and regret it instantly.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "93_owls_mottled_wood_owl_in_bhigwan_august_2025_by_t.jpg",
+    "headline": "ANSWER: 12",
+    "vo": "All twelve months. If you said February, minus one. Yes, every single month has at least twenty eight days.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "62_dog_expressions_human_canine_friendship_girl_hugging_her_dog_tig.jpg",
+    "headline": "QUESTION 2",
+    "vo": "Two. Which is heavier, one kilo of steel, or feathers? Sounds easy, right? Half of you just got trapped.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "63_dog_expressions_human_canine_friendship_smiling_girl_hugging_her.jpg",
+    "headline": "SAME WEIGHT",
+    "vo": "Same weight. A kilo is a kilo. Two for two? Steel feels heavier, but weight does not care about feelings.",
+    "sfx": "ui_click.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "114_usa_landmarks_statue_of_liberty_statue_liberty_island_new_.jpg",
+    "headline": "QUESTION 3",
+    "vo": "Three. What is the capital city of Australia? Sydney? It is not Sydney, and it is not Melbourne either.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "112_usa_landmarks_new_york_city_new_york_usa_statue_of_liberty.jpg",
+    "headline": "CANBERRA!",
+    "vo": "Canberra. Sydney just stole your point. The answer everyone forgets until the quiz is over.",
+    "sfx": "flip_whoosh.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "136_coffee_a_small_cup_of_coffee.jpg",
+    "headline": "QUESTION 4",
+    "vo": "Four. What gets wetter the more it dries? Think bathroom. Think beach towel. Think again.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "154_coffee_espresso_coffee_01.jpg",
+    "headline": "A TOWEL",
+    "vo": "A towel. Now the final boss question. It dries you, and gets soaked doing it.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "81_weather_port_and_lighthouse_overnight_storm_with_lightni.jpg",
+    "headline": "FINAL QUESTION",
+    "vo": "Five. I speak without a mouth. I hear without ears. What am I? Last chance to protect your perfect score.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "82_weather_lightning_in_dallas_2015.jpg",
+    "headline": "AN ECHO",
+    "vo": "An echo. Comment your score, zero to five. Geniuses only. Be honest, geniuses. No lying in the comments.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.3
+   }
+  ]
+ },
+ {
+  "slug": "27_ranking_alarms_trauma",
+  "title": "Ranking Alarms by Trauma ⏰😭",
+  "style": {
+   "head_color": "#FF6B6B",
+   "head_y": 190,
+   "head_size": 88,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.12,
+   "speed": 1.26,
+   "tempo": 1.14,
+   "pitch": 1.12,
+   "bgm": "8bit_dungeon_boss.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "119_retro_tech_phones_rotary_telephone_portsmouth_city_museum.jpg",
+    "headline": "#1 ALARM\nWILL HAUNT YOU",
+    "vo": "Ranking alarms by trauma. Number one still haunts me. Wait for number one. You have heard it before.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "118_retro_tech_phones_british_made_antique_rotary_telephone.jpg",
+    "headline": "#5 GENTLE\nBIRDS",
+    "vo": "Number five, gentle birds. Cute. You sleep through it. Peaceful, beautiful, and completely useless on Monday morning.",
+    "sfx": "bubble_pop.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "139_beach_summer_sunset_at_noronhas_beach.jpg",
+    "headline": "#4 OCEAN\nWAVES",
+    "vo": "Four, ocean waves. Now your dream has a beach. You are not waking up. You are entering a spa.",
+    "sfx": "swoosh_small.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "141_beach_summer_miami_beach_canal_sunset_islands.jpg",
+    "headline": "STILL ASLEEP",
+    "vo": "You wake up two hours late, fully relaxed. Your boss does not care about your ocean journey.",
+    "sfx": "ui_pop_dry.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "142_city_night_price_building_illuminated_at_night_in_quebe.jpg",
+    "headline": "#3 CLASSIC\nBEEP BEEP",
+    "vo": "Three, classic beep beep. Instant heart attack. That sound rewires your brain in one week.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "143_city_night_chateau_frontenac_illuminated_at_night_in_qu.jpg",
+    "headline": "PURE PANIC",
+    "vo": "Your body jumps before your brain loads. Even hearing it in a video hurts a little.",
+    "sfx": "transition_snap.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "151_food_big_mac_hamburger.jpg",
+    "headline": "#2 MOM\nYELLING",
+    "vo": "Two, your mom yelling your full name. Full government name. Middle name included? You are already standing up.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "100_food_pizza_vegetarian_pizza.jpg",
+    "headline": "YOU'RE UP",
+    "vo": "No snooze button survives that voice. Faster than any alarm clock ever invented.",
+    "sfx": "flip_whoosh.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "84_weather_mammatus_clouds_and_lightning_ahead_of_a_severe_.jpg",
+    "headline": "AND #1 IS...",
+    "vo": "And number one, the alarm you set yourself. The one you promised would change your life.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "83_weather_sheet_lightning_over_mt_wellington.jpg",
+    "headline": "5 AM YOU",
+    "vo": "Five A M you, judging sleepy you. Comment your alarm number. Comment one to five. Which alarm owns you?",
+    "sfx": "impact_cine.wav",
+    "motion": "shake",
+    "pad": 0.3
+   }
+  ]
+ },
+ {
+  "slug": "28_feels_illegal_4_loop",
+  "title": "Things That Feel Illegal Part 4 😭",
+  "style": {
+   "head_color": "#4ECDC4",
+   "head_y": 190,
+   "head_size": 92,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.12,
+   "speed": 1.28,
+   "tempo": 1.15,
+   "pitch": 1.12,
+   "bgm": "disco_con_tutti.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "101_food_pizza_supreme_pizza.jpg",
+    "headline": "FEELS ILLEGAL\nPART 4",
+    "vo": "Things that feel illegal, part four. Taking the last slice.",
+    "sfx": "crunch_bite.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "102_food_pizza_pizza_de_el_imperio_de_la_pizza_buenos_aires.jpg",
+    "headline": "LAST SLICE",
+    "vo": "While everyone is watching. Slowly.",
+    "sfx": "ui_pop_dry.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "85_dog_expressions_dog_smiling_image.jpg",
+    "headline": "WALKING PAST\nA COP",
+    "vo": "Walking past police, suddenly forgetting how arms work.",
+    "sfx": "swoosh_small.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "86_dog_expressions_a_dog_smile.jpg",
+    "headline": "ACT NORMAL",
+    "vo": "Act normal. Your walk is now suspicious.",
+    "sfx": "ui_click.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "87_dog_expressions_dog_smiling_at_the_camera_reta_buenos_aires_.jpg",
+    "headline": "LEAVING SHOP\nNO BAG",
+    "vo": "Leaving a shop with no bag, holding your receipt up.",
+    "sfx": "camera_shutter.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "88_capybara_cattle_tyrant_machetornis_rixosa_on_capybara.jpg",
+    "headline": "PROOF!",
+    "vo": "Proof. I paid. Please believe me.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "89_capybara_yellow_headed_caracara_milvago_chimachima_on.jpg",
+    "headline": "WHICH ONE\nIS YOU?",
+    "vo": "Which one is you? Comment one, two, or three. Things that feel illegal.",
+    "sfx": "flip_whoosh.wav",
+    "motion": "snap",
+    "pad": 0.25
+   }
+  ]
+ },
+ {
+  "slug": "29_last_slice_pizza",
+  "title": "The Last Slice of Pizza 🍕",
+  "style": {
+   "head_color": "#FF9F1C",
+   "head_y": 190,
+   "head_size": 88,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.12,
+   "speed": 1.18,
+   "tempo": 1.08,
+   "pitch": 1.06,
+   "bgm": "wallpaper.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "stick1_pizza.png",
+    "headline": "ONE SLICE\nLEFT",
+    "vo": "One slice of pizza left. Two best friends. Zero mercy. The friendship is strong. The hunger is stronger.",
+    "sfx": "crunch_bite.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "stick2_stare.png",
+    "headline": "THE STARE",
+    "vo": "They stare. Nobody blinks. Nobody breathes. One move, and the war begins instantly.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "stick3_clock.png",
+    "headline": "10 MINUTES",
+    "vo": "Ten minutes pass. The cheese gets cold. Friendship colder. The pizza is dying. So is their patience.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "stick4_split.png",
+    "headline": "SPLIT IT?",
+    "vo": "Split it, says one. A genius idea. A trap. Half each sounds fair. Too fair. Suspiciously fair.",
+    "sfx": "ui_pop_dry.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "stick5_box.png",
+    "headline": "WAIT...",
+    "vo": "Wait. The box feels heavy. Something is inside. He lifts it slowly. She gasps loudly.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "stick6_eat.png",
+    "headline": "SECOND PIZZA",
+    "vo": "A whole second pizza, hidden underneath all along. They forgot they ordered two. Classic genius move.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "stick7_friend.png",
+    "headline": "BEST FRIENDS",
+    "vo": "They laugh. They eat. Then one slice remains again. Peace at last. For exactly thirty seconds.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "stick8_loop.png",
+    "headline": "ONE SLICE\nLEFT",
+    "vo": "One slice of pizza left. Two best friends. Comment who wins. Comment who wins round two.",
+    "sfx": "crunch_bite.wav",
+    "motion": "snap",
+    "pad": 0.3
+   }
+  ]
+ },
+ {
+  "slug": "30_2000s_kids_remember",
+  "title": "Things 2000s Kids Remember 😭",
+  "style": {
+   "head_color": "#C77DFF",
+   "head_y": 190,
+   "head_size": 88,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.12,
+   "speed": 1.22,
+   "tempo": 1.11,
+   "pitch": 1.09,
+   "bgm": "retrofuture_clean.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "120_retro_tech_phones_woman_typing_on_a_vintage_typewriter_rotary_.jpg",
+    "headline": "2000s KIDS\nREMEMBER",
+    "vo": "Things two thousands kids remember. Number one hurts most. If you know, you know. If not, sit down.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "119_retro_tech_phones_rotary_telephone_portsmouth_city_museum.jpg",
+    "headline": "#5 DIAL-UP\nINTERNET",
+    "vo": "Five, dial up internet. That screech meant homework time. You could not use the phone and internet together.",
+    "sfx": "typekey_hard.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "128_cars_bcer_street_car_1904_model.jpg",
+    "headline": "#4 DVD\nMENU LOOP",
+    "vo": "Four, the D V D menu looping while you made snacks. That menu music is still burned into your brain.",
+    "sfx": "ui_click.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "78_cars_classic_car_in_havana.jpg",
+    "headline": "#3 BLOCKBUSTER\nFRIDAY",
+    "vo": "Three, Friday night, picking one movie for the whole family. One movie. One night. No streaming. No mercy.",
+    "sfx": "flip_whoosh.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "79_cars_classic_car_show_boscawen_street_truro_cornwall_.jpg",
+    "headline": "CHOOSE WISELY",
+    "vo": "Choose wrong, and your weekend is ruined. Your siblings voted against you every single time.",
+    "sfx": "ui_pop_dry.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "80_cars_malta_classic_car_museum_20231205_162720.jpg",
+    "headline": "#2 BLOWING\nTHE CARTRIDGE",
+    "vo": "Two, blowing the game cartridge like a magic spell. Blow, tap twice, pray, then press start.",
+    "sfx": "swoosh_small.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "149_school_office_wenger_backpack.jpg",
+    "headline": "IT WORKED",
+    "vo": "It worked every time. Science cannot explain it. Engineers hate this one simple trick.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "150_school_office_military_backpack_01.jpg",
+    "headline": "AND #1...",
+    "vo": "And number one, the thing nobody warned us about. This one separates kids from legends.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "109_winter_snow_snowman_in_cp_40920.jpg",
+    "headline": "COMING HOME\nBEFORE DARK",
+    "vo": "Coming home before dark, or facing the final boss, mom. The streetlights were the real alarm clock.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "111_winter_snow_an_artificial_snowman.jpg",
+    "headline": "COMMENT YOURS",
+    "vo": "Comment your number one memory. Two thousands kids only. Best memory wins. Drop yours below.",
+    "sfx": "sparkle.wav",
+    "motion": "snap",
+    "pad": 0.3
+   }
+  ]
+ },
+ {
+  "slug": "31_dollar_1990_vs_2027",
+  "title": "$1 in 1990 vs $1 in 2027 💸",
+  "style": {
+   "head_color": "#FFD93D",
+   "head_y": 190,
+   "head_size": 88,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.12,
+   "speed": 1.24,
+   "tempo": 1.12,
+   "pitch": 1.1,
+   "bgm": "volatile_reaction.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "74_money_coins_this_is_a_stack_of_gold_coins.jpg",
+    "headline": "$1 IN 1990\nVS 2027",
+    "vo": "One dollar in nineteen ninety, versus twenty twenty seven. The ending hurts. Wait until you see what it buys now.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "124_money_coins_india_chandragupta_ii_gupta_period_coin_with.jpg",
+    "headline": "1990: CANDY\nFEAST",
+    "vo": "Nineteen ninety, one dollar bought a candy feast. Pocket money made you feel rich for a day.",
+    "sfx": "ui_pop_dry.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "125_money_coins_447_xianfeng_coins_large_denomination_coins_.jpg",
+    "headline": "PLUS CHANGE",
+    "vo": "Gum, soda, chips, and change left over. You walked out feeling like a millionaire.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "151_food_big_mac_hamburger.jpg",
+    "headline": "BURGER?",
+    "vo": "A burger was about one dollar. A whole burger. Today that burger wants a small loan.",
+    "sfx": "crunch_bite.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "100_food_pizza_vegetarian_pizza.jpg",
+    "headline": "PIZZA SLICE",
+    "vo": "Pizza slice, arcade games, movie rental, all near a dollar. One dollar stretched like it had superpowers.",
+    "sfx": "flip_whoosh.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "136_coffee_a_small_cup_of_coffee.jpg",
+    "headline": "2027: COFFEE?",
+    "vo": "Twenty twenty seven, one dollar buys, part of a coffee. Not a whole coffee. A coffee contribution.",
+    "sfx": "ui_click.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "155_coffee_la_marzocco_espressobryggare_espresso_machin.jpg",
+    "headline": "TIP SCREEN",
+    "vo": "Then the tip screen asks for twenty percent more. The screen spins around. Guilt loading.",
+    "sfx": "transition_snap.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "156_coffee_espresso_machiato_lrm_20260212_142211.jpg",
+    "headline": "PARKING?",
+    "vo": "Parking for nine minutes. Maybe. If you are lucky. Nine minutes of parking. Living the dream.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "142_city_night_price_building_illuminated_at_night_in_quebe.jpg",
+    "headline": "THE TRUTH",
+    "vo": "Same dollar. Different universe. Comment what one dollar bought you. What did one dollar buy when you were a kid?",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.3
+   }
+  ]
+ },
+ {
+  "slug": "32_ai_homework_3_teacher",
+  "title": "AI Did My Homework Part 3 😭",
+  "style": {
+   "head_color": "#00F5D4",
+   "head_y": 190,
+   "head_size": 88,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.12,
+   "speed": 1.25,
+   "tempo": 1.13,
+   "pitch": 1.11,
+   "bgm": "impact_moderato.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "149_school_office_wenger_backpack.jpg",
+    "headline": "TEACHER\nFOUGHT BACK",
+    "vo": "A I did my homework, part three. This time, teacher fought back. Part two ended with detention. Part three gets worse.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "150_school_office_military_backpack_01.jpg",
+    "headline": "11 PM AGAIN",
+    "vo": "Eleven P M. Same essay. Same panic. New plan. I promised myself never again. I lied.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "120_retro_tech_phones_woman_typing_on_a_vintage_typewriter_rotary_.jpg",
+    "headline": "MAKE IT\nSOUND HUMAN",
+    "vo": "I told A I, make it sound human. Big mistake. Human, but not too human. That was the prompt.",
+    "sfx": "typing_loop.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "121_monkeys_green_monkey_chlorocebus_sabaeus_juvenile_he.jpg",
+    "headline": "IT ADDED\nSLANG",
+    "vo": "It added slang from twenty fifteen. No cap, Shakespeare. The essay sounded like a time traveller.",
+    "sfx": "ui_pop_dry.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "123_monkeys_samango_monkey_cercopithecus_mitis_erythrarc.jpg",
+    "headline": "TEACHER\nSMILED",
+    "vo": "Teacher smiled. That smile meant danger. Teachers only smile like that before disaster.",
+    "sfx": "transition_snap.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "92_owls_eastern_screech_owl.jpg",
+    "headline": "READ IT\nOUT LOUD",
+    "vo": "She said, read your favourite line out loud. My soul left my body immediately.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "93_owls_mottled_wood_owl_in_bhigwan_august_2025_by_t.jpg",
+    "headline": "DELVE INTO\nTHE VIBES",
+    "vo": "I read, delve into the vibes, bestie. Silence. The whole class turned around slowly.",
+    "sfx": "flip_whoosh.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "94_penguins_2019_03_03_chinstrap_penguin_on_barrientos_i.jpg",
+    "headline": "DETENTION",
+    "vo": "Detention. But she gave the essay an A. Comment part four? Part four if I survive. Comment yes or no.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.3
+   }
+  ]
+ },
+ {
+  "slug": "33_stop_saving_2027",
+  "title": "Stop Saving '2027 Is My Year' 🔥",
+  "style": {
+   "head_color": "#FFD93D",
+   "head_y": 190,
+   "head_size": 72,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.12,
+   "speed": 1.08,
+   "tempo": 1.03,
+   "pitch": 1.05,
+   "bgm": "heroic_age.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "113_usa_landmarks_statue_of_liberty_ny.jpg",
+    "headline": "STOP SAVING\n\"2027 IS MY YEAR.\"",
+    "vo": "Stop saving '2027 is my year' for midnight.",
+    "sfx": "bass_hit_short.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "146_gym_kettlebell_swing_with_arms_fully_extended.jpg",
+    "headline": "2026 DIDN'T\nFAIL YOU.",
+    "vo": "2026 didn't fail you—",
+    "sfx": "transition_snap.wav",
+    "motion": "snap",
+    "pad": 0.05
+   },
+   {
+    "img": "145_gym_ukasz_klonowski_zawody_hardstyle_kettlebell_.jpg",
+    "headline": "2026 DIDN'T\nFAIL YOU.",
+    "vo": "it just exposed every excuse",
+    "sfx": "swipe_short.wav",
+    "motion": "snap",
+    "pad": 0.05
+   },
+   {
+    "img": "156_coffee_espresso_machiato_lrm_20260212_142211.jpg",
+    "headline": "2026 DIDN'T\nFAIL YOU.",
+    "vo": "you kept on autopilot.",
+    "sfx": "ui_pop_dry.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "115_space_nasa_astronaut_leland_d_melvin_with_his_dogs.jpg",
+    "headline": "DROP 1 HABIT.\nKEEP 1 PROOF.",
+    "vo": "You don't need a 12-step overhaul. Pick one habit to kill tonight, and one small proof you'll ship in week one.",
+    "sfx": "marker_line.wav",
+    "motion": "zoom",
+    "pad": 0.15
+   },
+   {
+    "img": "131_weather_ring_billed_gull_and_a_rainbow_52910.jpg",
+    "headline": "RULE: SMALLER,\nLOUDER, SOONER.",
+    "vo": "Smaller scope. Louder consistency. Sooner feedback.",
+    "sfx": "flip_whoosh.wav",
+    "motion": "pan",
+    "pad": 0.15
+   },
+   {
+    "img": "95_penguins_penguin_in_antarctica_jumping_out_of_the_wat.jpg",
+    "headline": "COMMENT YOUR 1\nNON-NEGOTIABLE.",
+    "vo": "2026 is closing. Comment your one non-negotiable for 2027—and actually keep it.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.35
+   }
+  ]
+ },
+ {
+  "slug": "34_2026_in_30_seconds",
+  "title": "2026 in 30 Seconds 😭⏰",
+  "style": {
+   "head_color": "#FFD93D",
+   "head_y": 190,
+   "head_size": 84,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.12,
+   "speed": 1.15,
+   "tempo": 1.07,
+   "pitch": 1.07,
+   "bgm": "clash_defiant.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "114_usa_landmarks_statue_of_liberty_statue_liberty_island_new_.jpg",
+    "headline": "2026 IN\n30 SECONDS",
+    "vo": "Twenty twenty six in thirty seconds. Number one is the moment nobody saw coming.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "147_gym_sky_soldier_executes_the_kettlebell_carry_du.jpg",
+    "headline": "#5 JANUARY:\nNEW ME",
+    "vo": "Number five, January. New year, new me. Gym packed. Resolutions loud. Confidence at one hundred percent.",
+    "sfx": "transition_snap.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "96_penguins_adelie_penguins_in_the_south_shetland_island.jpg",
+    "headline": "#4 FEBRUARY:\nOLD ME",
+    "vo": "Number four, February. Old me returned. Gym empty. Couch undefeated. The resolution lasted eleven days.",
+    "sfx": "swipe_short.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "116_space_astronaut_edwin_aldrin_descends_the_lunar_mo.jpg",
+    "headline": "#3 AI DID\nEVERYTHING",
+    "vo": "Number three, A I did our homework, our emails, our excuses. Teachers fought back. We still asked A I.",
+    "sfx": "typing_loop.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "133_frogs_variegated_golden_frog_mantella_baroni_ranom.jpg",
+    "headline": "#2 PRICES\nWENT UP",
+    "vo": "Number two, everything cost more. Coffee, rent, parking, breathing near a tip screen. Our wallets felt that.",
+    "sfx": "ui_click.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "130_weather_rainbow_lorikeet_trichoglossus_moluccanus_mo.jpg",
+    "headline": "#1 IS\nCOMING...",
+    "vo": "But number one was not the chaos. Not the prices. Not the plot twists. It was quieter than that.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.18
+   },
+   {
+    "img": "63_dog_expressions_human_canine_friendship_smiling_girl_hugging_her.jpg",
+    "headline": "#1: YOU'RE\nSTILL HERE",
+    "vo": "Number one, you are still here. Tired, maybe. Behind, maybe. But still here, and that counts.",
+    "sfx": "chime_crystal.wav",
+    "motion": "zoom",
+    "pad": 0.18
+   },
+   {
+    "img": "117_space_bruce_mccandless_ii_during_eva_in_1984.jpg",
+    "headline": "ONE WORD\nONLY",
+    "vo": "Comment your twenty twenty six in one word. One word only. Mine is, survived.",
+    "sfx": "sparkle.wav",
+    "motion": "snap",
+    "pad": 0.3
+   }
+  ]
+ },
+ {
+  "slug": "35_we_need_to_talk_2am",
+  "title": "My Friend Texted 'We Need to Talk' at 2 AM 😭📱",
+  "style": {
+   "head_color": "#4ECDC4",
+   "head_y": 190,
+   "head_size": 80,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.16,
+   "speed": 1.15,
+   "tempo": 1.07,
+   "pitch": 1.07,
+   "bgm": "hitman.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "07_night_cat_30394375124.jpg",
+    "headline": "[2:07 AM]\nWE NEED TO TALK",
+    "vo": "My friend texted, we need to talk, at two A M. My heart completely stopped.",
+    "sfx": "bass_hit_short.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "134_frogs_golden_eyed_tree_frog_agalychnis_annae_1.jpg",
+    "headline": "[2:08 AM]\nARE YOU AWAKE?",
+    "vo": "Nobody sends that at two A M for good news. Nobody. I sat up like a horror movie character.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "72_monkeys_portrait_of_langur.jpg",
+    "headline": "TYPING...\nTYPING...",
+    "vo": "Then, typing. Stopped. Typing again. Three little dots have never felt so dangerous in my life.",
+    "sfx": "typing_loop.wav",
+    "motion": "snap",
+    "pad": 0.18
+   },
+   {
+    "img": "09_siamesin_lilac_0001.jpg",
+    "headline": "IT'S ABOUT\nLAST NIGHT",
+    "vo": "Then he sent, it's about last night. I replayed every joke, every borrowed fry, every awkward goodbye.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "57_popular_live_reaction_meme_template.jpg",
+    "headline": "DON'T TELL\nANYONE",
+    "vo": "Don't tell anyone, he wrote. My brain invented seventeen different crimes in four seconds flat.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "08_refuse_fed_cat.jpg",
+    "headline": "HONEST\nOPINION?",
+    "vo": "I typed, bro, what happened? He replied, I need your honest opinion. Right now. Tonight.",
+    "sfx": "ui_click.wav",
+    "motion": "snap",
+    "pad": 0.12
+   },
+   {
+    "img": "135_frogs_the_green_and_golden_bell_frog.jpg",
+    "headline": "PHOTO\nLOADING...",
+    "vo": "Then a photo loaded. Slowly. Painfully slowly. Like the Wi-Fi was enjoying my suffering.",
+    "sfx": "transition_snap.wav",
+    "motion": "snap",
+    "pad": 0.18
+   },
+   {
+    "img": "62_dog_expressions_human_canine_friendship_girl_hugging_her_dog_tig.jpg",
+    "headline": "IT WAS\nPIZZA.",
+    "vo": "It was pizza. Two pizzas. He needed help choosing toppings for a surprise pizza night tomorrow.",
+    "sfx": "chime_crystal.wav",
+    "motion": "zoom",
+    "pad": 0.18
+   },
+   {
+    "img": "06_false_alarm_a.jpg",
+    "headline": "FALSE\nALARM",
+    "vo": "We need to talk means pizza now. Comment, what would you have thought at two A M?",
+    "sfx": "bubble_pop.wav",
+    "motion": "snap",
+    "pad": 0.3
+   }
+  ]
+ },
+ {
+  "slug": "36_brain_lying",
+  "title": "Your Brain Is Lying to You Right Now 🧠😭",
+  "style": {
+   "head_color": "#FFD93D",
+   "head_y": 190,
+   "head_size": 84,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.14,
+   "speed": 1.15,
+   "tempo": 1.07,
+   "pitch": 1.07,
+   "bgm": "investigations.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "92_owls_eastern_screech_owl.jpg",
+    "headline": "YOUR BRAIN\nIS LYING",
+    "vo": "Your brain is lying to you right now. Three tricks, and the last one is happening while you watch this.",
+    "sfx": "bass_hit_short.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "82_weather_lightning_in_dallas_2015.jpg",
+    "headline": "TRICK 1:\nFAKE MEMORY",
+    "vo": "Trick one, fake memories. Hear a story enough times, and your brain quietly files it as something you lived.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "121_monkeys_green_monkey_chlorocebus_sabaeus_juvenile_he.jpg",
+    "headline": "TRICK 2:\nYOU FILLED IT IN",
+    "vo": "Trick two, your eyes have a blind spot, so your brain paints over the gap and never tells you.",
+    "sfx": "ui_click.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "84_weather_mammatus_clouds_and_lightning_ahead_of_a_severe_.jpg",
+    "headline": "BUT WAIT...\n#3 IS WORSE",
+    "vo": "But wait. Trick three is worse, because it does not change what you see. It changes what you choose.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "88_capybara_cattle_tyrant_machetornis_rixosa_on_capybara.jpg",
+    "headline": "TRICK 3:\nFIRST = TRUE",
+    "vo": "Your brain trusts the first version it hears, even after proof. That is why first impressions feel like facts.",
+    "sfx": "transition_snap.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "85_dog_expressions_dog_smiling_image.jpg",
+    "headline": "WHICH FOOLED\nYOU? 1, 2 OR 3",
+    "vo": "So which trick fooled you, one, two, or three? Comment the number, no lying. Your brain already did enough.",
+    "sfx": "sparkle.wav",
+    "motion": "snap",
+    "pad": 0.14
+   }
+  ]
+ },
+ {
+  "slug": "37_losing_2_hours",
+  "title": "You're Losing 2 Hours Every Day 📱😭",
+  "style": {
+   "head_color": "#FF6B6B",
+   "head_y": 190,
+   "head_size": 84,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.14,
+   "speed": 1.15,
+   "tempo": 1.07,
+   "pitch": 1.07,
+   "bgm": "sneaky_snitch.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "118_retro_tech_phones_british_made_antique_rotary_telephone.jpg",
+    "headline": "YOU'RE LOSING\n2 HOURS DAILY",
+    "vo": "You are losing two hours every day, and no, it is not work. It is the scroll you do not remember.",
+    "sfx": "bass_hit_short.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "136_coffee_a_small_cup_of_coffee.jpg",
+    "headline": "#4 MORNING\nPHONE CHECK",
+    "vo": "Number four, the morning check. Five minutes becomes twenty five, before your feet touch the floor.",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "149_school_office_wenger_backpack.jpg",
+    "headline": "#3 ONE MORE\nVIDEO",
+    "vo": "Number three, one more video. That sentence has stolen more evenings than homework ever did.",
+    "sfx": "swipe_short.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "78_cars_classic_car_in_havana.jpg",
+    "headline": "BUT WAIT...\n#1 IS WORSE",
+    "vo": "But wait, number one is worse than all of these combined, and you did it in the last hour.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "139_beach_summer_sunset_at_noronhas_beach.jpg",
+    "headline": "#1 WAITING\nSCROLLS",
+    "vo": "Waiting scrolls. Elevator, queue, red light. Thirty seconds here, forty there. Gone, with nothing to show.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "74_money_coins_this_is_a_stack_of_gold_coins.jpg",
+    "headline": "RECLAIM RULE:\nPHONE FACE DOWN",
+    "vo": "Reclaim rule, phone face down for the first hour. Comment your screen time, if you dare check it.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.14
+   }
+  ]
+ },
+ {
+  "slug": "38_born_after_2005",
+  "title": "Stop Scrolling If You Were Born After 2005 😭",
+  "style": {
+   "head_color": "#4ECDC4",
+   "head_y": 190,
+   "head_size": 84,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.14,
+   "speed": 1.15,
+   "tempo": 1.07,
+   "pitch": 1.07,
+   "bgm": "pixelland.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "11_surprised_cat.jpg",
+    "headline": "BORN AFTER\n2005? STOP.",
+    "vo": "Stop scrolling if you were born after two thousand five. This quiz decides your generation in thirty seconds.",
+    "sfx": "bass_hit_short.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "120_retro_tech_phones_woman_typing_on_a_vintage_typewriter_rotary_.jpg",
+    "headline": "1. NEVER USED\nA PAYPHONE?",
+    "vo": "One point if you have never used a payphone, and honestly thought it was a tiny prison for coins.",
+    "sfx": "ui_click.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "109_winter_snow_snowman_in_cp_40920.jpg",
+    "headline": "2. SCHOOL CLOSED\n= SNOW DAY POST?",
+    "vo": "One point if a snow day meant checking a post online, not listening to the radio at dawn.",
+    "sfx": "bubble_pop.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "123_monkeys_samango_monkey_cercopithecus_mitis_erythrarc.jpg",
+    "headline": "BUT WAIT...\nLAST ONE DECIDES",
+    "vo": "But wait, the last one decides everything, and older viewers are about to feel ancient.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "117_space_bruce_mccandless_ii_during_eva_in_1984.jpg",
+    "headline": "3. WIFI DOWN\n= PANIC?",
+    "vo": "One point if Wi-Fi down feels like an emergency, and restarting the router is your first aid.",
+    "sfx": "transition_snap.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "94_penguins_2019_03_03_chinstrap_penguin_on_barrientos_i.jpg",
+    "headline": "SCORE 0-3?\nCOMMENT IT",
+    "vo": "Score zero to three, comment it below. Three means certified post two thousand five. No arguing, grandpa.",
+    "sfx": "sparkle.wav",
+    "motion": "snap",
+    "pad": 0.14
+   }
+  ]
+ },
+ {
+  "slug": "39_message_never_sent",
+  "title": "The Message I Never Sent 💬😭",
+  "style": {
+   "head_color": "#C77DFF",
+   "head_y": 190,
+   "head_size": 84,
+   "cap_y": 1540,
+   "fg_size": 1020,
+   "fg_y": 450,
+   "bg_bright": -0.14,
+   "speed": 1.15,
+   "tempo": 1.07,
+   "pitch": 1.07,
+   "bgm": "meditation_impromptu_02.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85
+  },
+  "beats": [
+   {
+    "img": "141_beach_summer_miami_beach_canal_sunset_islands.jpg",
+    "headline": "THE MESSAGE\nI NEVER SENT",
+    "vo": "The message I never sent is still in my drafts, and it starts with four dangerous words.",
+    "sfx": "bass_hit_short.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "91_owls_eastern_screech_owl_rehabilitated_after_eye_.jpg",
+    "headline": "\"I WAS\nWRONG.\"",
+    "vo": "I was wrong. That was the whole beginning. Two years of pride, deleted in four words.",
+    "sfx": "typekey_soft.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "67_frogs_set_frog_on_a_leaf_2.jpg",
+    "headline": "I TYPED IT\n11 TIMES",
+    "vo": "I typed it eleven times. Every version sounded brave at midnight, and ridiculous by morning.",
+    "sfx": "typing_loop.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "83_weather_sheet_lightning_over_mt_wellington.jpg",
+    "headline": "BUT WAIT...\nHE TEXTED FIRST",
+    "vo": "But wait, last week, he texted first. One line. No drama. Just, hope you are doing okay.",
+    "sfx": "riser_sweep.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "116_space_astronaut_edwin_aldrin_descends_the_lunar_mo.jpg",
+    "headline": "I SENT IT\nIN 9 SECONDS",
+    "vo": "I opened the draft, read it once, and sent it in nine seconds. Two years, gone like that.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.14
+   },
+   {
+    "img": "141_beach_summer_miami_beach_canal_sunset_islands.jpg",
+    "headline": "SOME MESSAGES\nWAIT FOR YOU",
+    "vo": "He replied, took you long enough. Some messages wait for you. Comment yours, or finally send it.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.14
+   }
+  ]
+ },
+ {
+  "slug": "40_real_texting",
+  "title": "bro... we need to talk 😭📱",
+  "style": {
+   "custom_renderer": "output/40_real_texting/build_40.py",
+   "head_color": "#0A84FF",
+   "head_y": 190,
+   "head_size": 64,
+   "cap_y": 1540,
+   "fg_size": 1080,
+   "fg_y": 0,
+   "bg_bright": 0,
+   "speed": 1.0,
+   "tempo": 1.04,
+   "pitch": 1.0,
+   "bgm": "scheming_weasel_faster.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85,
+   "voices": {
+    "jake": "am_michael pitch0.94",
+    "me": "am_puck pitch1.08"
+   }
+  },
+  "beats": [
+   {
+    "img": "40_chat_01.png",
+    "headline": "WE NEED TO TALK",
+    "vo": "Bro. You awake? We need to talk.",
+    "sfx": "bass_hit_short.wav",
+    "motion": "snap",
+    "pad": 0.25
+   },
+   {
+    "img": "40_chat_08.png",
+    "headline": "WORSE.",
+    "vo": "Worse.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.55
+   },
+   {
+    "img": "40_chat_14.png",
+    "headline": "UR COUCH.",
+    "vo": "Your couch. You said you'd help me move it tomorrow. It's still in my hallway.",
+    "sfx": "bubble_pop.wav",
+    "motion": "snap",
+    "pad": 0.3
+   },
+   {
+    "img": "40_chat_19.png",
+    "headline": "WHAT WOULD U THINK?",
+    "vo": "What would you have thought? Comment it.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.5
+   }
+  ],
+  "note": "Custom iMessage-style renderer authoritative; beats here are summary anchors only. Supersedes/abolishes 35_we_need_to_talk_2am per Martin 2026-12-30."
+ },
+ {
+  "slug": "41_real_texting_v2",
+  "title": "bro texted URGENT at 3AM... then he CALLED 💀📱",
+  "style": {
+   "custom_renderer": "output/41_real_texting_v2/build_41.py",
+   "head_color": "#0A84FF",
+   "head_y": 190,
+   "head_size": 64,
+   "cap_y": 1540,
+   "fg_size": 1080,
+   "fg_y": 0,
+   "bg_bright": 0,
+   "speed": 1.0,
+   "tempo": 1.04,
+   "pitch": 1.0,
+   "bgm": "chase.mp3",
+   "bgm_vol": 1.0,
+   "voice_vol": 0.85,
+   "voices": {
+    "jake": "am_michael pitch0.94",
+    "me": "am_puck pitch1.08"
+   }
+  },
+  "beats": [
+   {
+    "img": "41_chat_01.png",
+    "headline": "URGENT 3:02 AM",
+    "vo": "Bro. Urgent. Wake up.",
+    "sfx": "bass_hit_short.wav",
+    "motion": "snap",
+    "pad": 0.25
+   },
+   {
+    "img": "41_chat_02.png",
+    "headline": "NO REPLY...",
+    "vo": "",
+    "sfx": "clock_tick.wav",
+    "motion": "snap",
+    "pad": 1.8
+   },
+   {
+    "img": "41_chat_03.png",
+    "headline": "JAKE CALLING",
+    "vo": "",
+    "sfx": "ringtone.wav (original synth)",
+    "motion": "snap",
+    "pad": 3.1
+   },
+   {
+    "img": "41_chat_04.png",
+    "headline": "CALL DECLINED",
+    "vo": "Nope.",
+    "sfx": "impact_cine.wav",
+    "motion": "snap",
+    "pad": 0.35
+   },
+   {
+    "img": "41_chat_12.png",
+    "headline": "A SPIDER.",
+    "vo": "A spider. On the ceiling. Right above my bed.",
+    "sfx": "bubble_pop.wav",
+    "motion": "snap",
+    "pad": 0.3
+   },
+   {
+    "img": "41_chat_17.png",
+    "headline": "WOULD U ANSWER??",
+    "vo": "Would you have answered? Comment it.",
+    "sfx": "chime_crystal.wav",
+    "motion": "snap",
+    "pad": 0.55
+   }
+  ],
+  "notes": "Martin refinement 2026-12-30: 3am urgent text, silence, call, rejected, then conversation. Replaces 40 in queue if Martin approves (40 superseded). Full dialogue in build_41.py BEATS."
  }
 ]

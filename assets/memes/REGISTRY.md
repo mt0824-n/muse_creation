@@ -57,3 +57,70 @@
 | 58_popular_npc_face_close_up.jpg | Popular memes | Public domain | Anonymous 4chan user | https://commons.wikimedia.org/wiki/File:NPC_face_close_up.jpg |
 | 59_popular_pizzacat.jpg | Popular memes | Public domain | United States Air Force | https://commons.wikimedia.org/wiki/File:PizzaCat.jpg |
 | 61_popular_meme.jpg | Popular memes | CC0 | Егор Леванович | https://commons.wikimedia.org/wiki/File:%D0%94%D0%A3%D0%9C%D0%95%D0%A0.png |
+
+## Expansion 2026-12-30 (variety batch)
+
+| File | Category | Licence | Artist | Source |
+|---|---|---|---|---|
+| 62_dog_expressions_human_canine_friendship_girl_hugging_her_dog_tig.jpg | Dog expressions | CC BY-SA 4.0 | Basile Morin | https://commons.wikimedia.org/wiki/File:Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg |
+| 63_dog_expressions_human_canine_friendship_smiling_girl_hugging_her.jpg | Dog expressions | CC BY-SA 4.0 | Basile Morin | https://commons.wikimedia.org/wiki/File:Human%E2%80%93canine_friendship_-_smiling_girl_hugging_her_dog_at_golden_hour_in_Laos.jpg |
+| 67_frogs_set_frog_on_a_leaf_2.jpg | Frogs | CC BY-SA 4.0 | Colowokanga | https://commons.wikimedia.org/wiki/File:Set_frog_on_a_leaf_(2).jpg |
+| 68_frogs_frog_220070971.jpg | Frogs | CC BY 3.0 | Mario Rojas Madrigal | https://commons.wikimedia.org/wiki/File:Frog_(220070971).jpeg |
+| 72_monkeys_portrait_of_langur.jpg | Monkeys | CC BY-SA 4.0 | Jimcorbet | https://commons.wikimedia.org/wiki/File:Portrait_of_Langur.jpg |
+| 74_money_coins_this_is_a_stack_of_gold_coins.jpg | Money coins | CC BY 2.0 | Maura Teague | https://commons.wikimedia.org/wiki/File:This_is_a_stack_of_gold_coins.jpg |
+| 78_cars_classic_car_in_havana.jpg | Cars | CC0 | Dudva | https://commons.wikimedia.org/wiki/File:Classic_car_in_Havana.jpg |
+| 79_cars_classic_car_show_boscawen_street_truro_cornwall_.jpg | Cars | CC0 | Mutney | https://commons.wikimedia.org/wiki/File:Classic_car_show,_Boscawen_Street,_Truro,_Cornwall_-_July_2024.jpg |
+| 80_cars_malta_classic_car_museum_20231205_162720.jpg | Cars | CC BY-SA 4.0 | Dwxn | https://commons.wikimedia.org/wiki/File:Malta_Classic_Car_Museum_20231205_162720.jpg |
+| 81_weather_port_and_lighthouse_overnight_storm_with_lightni.jpg | Weather | CC BY 2.0 | Maxime Raynal from France | https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg |
+| 82_weather_lightning_in_dallas_2015.jpg | Weather | Public domain | NOAA Photo Library | https://commons.wikimedia.org/wiki/File:Lightning_in_Dallas_2015.jpg |
+| 83_weather_sheet_lightning_over_mt_wellington.jpg | Weather | CC BY-SA 3.0 | JJ Harrison (https://www.jjharrison.com.au/) | https://commons.wikimedia.org/wiki/File:Sheet_Lightning_over_Mt_Wellington.jpg |
+| 84_weather_mammatus_clouds_and_lightning_ahead_of_a_severe_.jpg | Weather | CC BY 2.0 | Jim Vajda | https://commons.wikimedia.org/wiki/File:Mammatus_Clouds_and_Lightning_ahead_of_a_Severe_Storm.jpg |
+| 85_dog_expressions_dog_smiling_image.jpg | Dog expressions | CC0 | Kanimozhi Vennila | https://commons.wikimedia.org/wiki/File:Dog_smiling_image.jpg |
+| 86_dog_expressions_a_dog_smile.jpg | Dog expressions | CC BY-SA 4.0 | Rasheedhrasheed | https://commons.wikimedia.org/wiki/File:A_DOG_SMILE.jpg |
+| 87_dog_expressions_dog_smiling_at_the_camera_reta_buenos_aires_.jpg | Dog expressions | CC0 | Maxd2 | https://commons.wikimedia.org/wiki/File:Dog_smiling_at_the_camera_-_Reta,_Buenos_Aires,_Argentina_(04-01-2024).jpg |
+| 88_capybara_cattle_tyrant_machetornis_rixosa_on_capybara.jpg | Capybara | CC BY-SA 4.0 | Charles J. Sharp | https://commons.wikimedia.org/wiki/File:Cattle_tyrant_(Machetornis_rixosa)_on_Capybara.jpg |
+| 89_capybara_yellow_headed_caracara_milvago_chimachima_on.jpg | Capybara | CC BY-SA 4.0 | Charles J. Sharp | https://commons.wikimedia.org/wiki/File:Yellow-headed_caracara_(Milvago_chimachima)_on_capybara_(Hydrochoeris_hydrochaeris).JPG |
+| 91_owls_eastern_screech_owl_rehabilitated_after_eye_.jpg | Owls | CC BY-SA 4.0 | Rhododendrites | https://commons.wikimedia.org/wiki/File:Eastern_screech_owl_rehabilitated_after_eye_injury_(44333).jpg |
+| 92_owls_eastern_screech_owl.jpg | Owls | CC BY-SA 3.0 | Wolfgang Wander | https://commons.wikimedia.org/wiki/File:Eastern_Screech_Owl.jpg |
+| 93_owls_mottled_wood_owl_in_bhigwan_august_2025_by_t.jpg | Owls | CC BY-SA 4.0 | Tisha Mukherjee | https://commons.wikimedia.org/wiki/File:Mottled_Wood-Owl_in_Bhigwan_August_2025_by_Tisha_Mukherjee_09.jpg |
+| 94_penguins_2019_03_03_chinstrap_penguin_on_barrientos_i.jpg | Penguins | CC BY-SA 4.0 | Gordon Leggett | https://commons.wikimedia.org/wiki/File:2019-03-03_Chinstrap_penguin_on_Barrientos_Island,_Antarctica.jpg |
+| 95_penguins_penguin_in_antarctica_jumping_out_of_the_wat.jpg | Penguins | CC BY 2.0 | Christopher Michel | https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg |
+| 96_penguins_adelie_penguins_in_the_south_shetland_island.jpg | Penguins | CC BY-SA 2.0 | ravas51 | https://commons.wikimedia.org/wiki/File:Adelie_penguins_in_the_South_Shetland_Islands.jpg |
+| 100_food_pizza_vegetarian_pizza.jpg | Food pizza | CC BY-SA 4.0 | Petar Milošević | https://commons.wikimedia.org/wiki/File:Vegetarian_Pizza.jpg |
+| 101_food_pizza_supreme_pizza.jpg | Food pizza | Public domain | Scott Bauer | https://commons.wikimedia.org/wiki/File:Supreme_pizza.jpg |
+| 102_food_pizza_pizza_de_el_imperio_de_la_pizza_buenos_aires.jpg | Food pizza | CC0 | Neo139 | https://commons.wikimedia.org/wiki/File:Pizza_de_%22El_Imperio_de_la_Pizza%22_(Buenos_Aires).jpg |
+| 109_winter_snow_snowman_in_cp_40920.jpg | Winter snow | CC BY-SA 4.0 | Rhododendrites | https://commons.wikimedia.org/wiki/File:Snowman_in_CP_(40920).jpg |
+| 111_winter_snow_an_artificial_snowman.jpg | Winter snow | CC0 | Bim24 | https://commons.wikimedia.org/wiki/File:An_artificial_snowman.jpg |
+| 112_usa_landmarks_new_york_city_new_york_usa_statue_of_liberty.jpg | USA landmarks | CC BY-SA 4.0 | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Statue_of_Liberty_--_2012_--_6660.jpg |
+| 113_usa_landmarks_statue_of_liberty_ny.jpg | USA landmarks | CC BY 2.0 | William Warby | https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NY.jpg |
+| 114_usa_landmarks_statue_of_liberty_statue_liberty_island_new_.jpg | USA landmarks | CC BY-SA 4.0 | Christian David | https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_statue,_Liberty_Island,_New_York.jpg |
+| 115_space_nasa_astronaut_leland_d_melvin_with_his_dogs.jpg | Space | Public domain | Robert Markowitz | https://commons.wikimedia.org/wiki/File:NASA_astronaut_Leland_D._Melvin_with_his_dogs_Jake_and_Scout.jpg |
+| 116_space_astronaut_edwin_aldrin_descends_the_lunar_mo.jpg | Space | Public domain | Neil A. Armstrong | https://commons.wikimedia.org/wiki/File:Astronaut_Edwin_Aldrin_descends_the_Lunar_Module_ladder,_AS11-40-5868_(21037483754).jpg |
+| 117_space_bruce_mccandless_ii_during_eva_in_1984.jpg | Space | Public domain | NASA | https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg |
+| 118_retro_tech_phones_british_made_antique_rotary_telephone.jpg | Retro tech phones | CC0 | Amitbalani | https://commons.wikimedia.org/wiki/File:British-made_Antique_Rotary_Telephone.jpg |
+| 119_retro_tech_phones_rotary_telephone_portsmouth_city_museum.jpg | Retro tech phones | CC BY 4.0 | Tim Sheerman-Chase | https://commons.wikimedia.org/wiki/File:Rotary_Telephone,_Portsmouth_City_Museum.jpg |
+| 120_retro_tech_phones_woman_typing_on_a_vintage_typewriter_rotary_.jpg | Retro tech phones | CC BY 2.0 | Shixart1985 | https://commons.wikimedia.org/wiki/File:Woman_typing_on_a_vintage_typewriter._Rotary_telephone_next_to_a_typewriter.jpg |
+| 121_monkeys_green_monkey_chlorocebus_sabaeus_juvenile_he.jpg | Monkeys | CC BY-SA 4.0 | Unknown | https://commons.wikimedia.org/wiki/File:Green_monkey_(Chlorocebus_sabaeus)_juvenile_head.jpg |
+| 123_monkeys_samango_monkey_cercopithecus_mitis_erythrarc.jpg | Monkeys | CC BY-SA 4.0 | Charles J. Sharp | https://commons.wikimedia.org/wiki/File:Samango_monkey_(Cercopithecus_mitis_erythrarchus)_Mount_Sheba.jpg |
+| 124_money_coins_india_chandragupta_ii_gupta_period_coin_with.jpg | Money coins | CC0 | anonymous | https://commons.wikimedia.org/wiki/File:India,_Chandragupta_II,_Gupta_Period_-_Coin_with_Figure_of_an_Archer_-_1977.62_-_Cleveland_Museum_of_Art.jpg |
+| 125_money_coins_447_xianfeng_coins_large_denomination_coins_.jpg | Money coins | CC0 | Gary Lee Todd, Ph.D. | https://commons.wikimedia.org/wiki/File:447_Xianfeng_Coins_-_Large_Denomination_Coins_%26_String_of_Regular_Coins.jpg |
+| 128_cars_bcer_street_car_1904_model.jpg | Cars | Public domain | Matthews, James Skitt, Major (1878-1970) | https://commons.wikimedia.org/wiki/File:BCER_Street_Car_1904_Model.jpg |
+| 130_weather_rainbow_lorikeet_trichoglossus_moluccanus_mo.jpg | Weather | CC BY-SA 4.0 | Charles J. Sharp | https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet_(Trichoglossus_moluccanus_moluccanus)_Sydney.jpg |
+| 131_weather_ring_billed_gull_and_a_rainbow_52910.jpg | Weather | CC BY-SA 4.0 | Rhododendrites | https://commons.wikimedia.org/wiki/File:Ring-billed_gull_and_a_rainbow_(52910).jpg |
+| 133_frogs_variegated_golden_frog_mantella_baroni_ranom.jpg | Frogs | CC BY-SA 4.0 | Charles J. Sharp | https://commons.wikimedia.org/wiki/File:Variegated_golden_frog_(Mantella_baroni)_Ranomafana.jpg |
+| 134_frogs_golden_eyed_tree_frog_agalychnis_annae_1.jpg | Frogs | CC BY-SA 4.0 | Charles J. Sharp | https://commons.wikimedia.org/wiki/File:Golden-eyed_tree_frog_(Agalychnis_annae)_1.jpg |
+| 135_frogs_the_green_and_golden_bell_frog.jpg | Frogs | CC0 | Bernard Spragg. NZ | https://commons.wikimedia.org/wiki/File:The_Green_and_Golden_Bell_Frog.jpg |
+| 136_coffee_a_small_cup_of_coffee.jpg | Coffee | CC BY-SA 2.0 | Julius Schorzman | https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG |
+| 139_beach_summer_sunset_at_noronhas_beach.jpg | Beach summer | CC BY-SA 3.0 | NicolasAlbuquerqueWolf | https://commons.wikimedia.org/wiki/File:Sunset_at_Noronhas%27_beach.jpg |
+| 141_beach_summer_miami_beach_canal_sunset_islands.jpg | Beach summer | Public domain | Curt Teich & Co. | https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Canal,_Sunset_Islands.jpg |
+| 142_city_night_price_building_illuminated_at_night_in_quebe.jpg | City night | CC0 | Wilfredo Rodríguez (Wilfredor) | https://commons.wikimedia.org/wiki/File:Price_Building_illuminated_at_night_in_Quebec_City.jpg |
+| 143_city_night_chateau_frontenac_illuminated_at_night_in_qu.jpg | City night | CC0 | Wilfredo Rodríguez (Wilfredor) | https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_illuminated_at_night_in_Quebec_City.jpg |
+| 145_gym_ukasz_klonowski_zawody_hardstyle_kettlebell_.jpg | Gym | CC0 | Łukasz Klonowski | https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Klonowski_zawody_hardstyle_kettlebell_2026.jpg |
+| 146_gym_kettlebell_swing_with_arms_fully_extended.jpg | Gym | CC BY-SA 4.0 | Taco fleur | https://commons.wikimedia.org/wiki/File:Kettlebell_swing_with_arms_fully_extended.jpg |
+| 147_gym_sky_soldier_executes_the_kettlebell_carry_du.jpg | Gym | Public domain | U.S. Army 173IBCT-A by Spc. Henry Villarama | https://commons.wikimedia.org/wiki/File:Sky_Soldier_executes_the_kettlebell_carry_during_ACFT_(5021636).jpg |
+| 149_school_office_wenger_backpack.jpg | School office | CC0 | Sir Tragedy | https://commons.wikimedia.org/wiki/File:Wenger_backpack.jpg |
+| 150_school_office_military_backpack_01.jpg | School office | CC0 | Pegasovagante | https://commons.wikimedia.org/wiki/File:Military_backpack_01.jpg |
+| 151_food_big_mac_hamburger.jpg | Food | CC0 | Evan-Amos | https://commons.wikimedia.org/wiki/File:Big_Mac_hamburger.jpg |
+| 154_coffee_espresso_coffee_01.jpg | Coffee | CC0 | Jubair1985 | https://commons.wikimedia.org/wiki/File:Espresso_Coffee_01.jpg |
+| 155_coffee_la_marzocco_espressobryggare_espresso_machin.jpg | Coffee | CC BY 4.0 | Foto: Jonn Leffmann | https://commons.wikimedia.org/wiki/File:La_Marzocco_-_Espressobryggare_-_Espresso_machine_-_Ystad_2026.jpg |
+| 156_coffee_espresso_machiato_lrm_20260212_142211.jpg | Coffee | CC BY-SA 4.0 | Matti Blume | https://commons.wikimedia.org/wiki/File:Espresso_machiato_(LRM_20260212_142211).jpg |
